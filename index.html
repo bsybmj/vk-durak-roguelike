@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0E1714" />
     <title>Козырной Дурак</title>
-    <style>html,body{color:#efe8d8;background:#0e1714;min-height:100%;margin:0}#boot{background:#0e1714;flex-direction:column;justify-content:center;align-items:center;gap:14px;min-height:100dvh;font-family:Georgia,Times New Roman,serif;display:flex}.boot-mark{background:#d4a44c;width:18px;height:18px;transform:rotate(45deg);box-shadow:0 3px #00000073}.boot-title{letter-spacing:.01em;font-size:28px}</style>
-    <script type="module" crossorigin src="./assets/index-NLDOTKke.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DMHWCzLa.css">
+    <style>html,body{color:#efe8d8;background:#0e1714;min-height:100%;margin:0}#boot{min-height:100vh;background:#0e1714;flex-direction:column;justify-content:center;align-items:center;gap:14px;min-height:100dvh;font-family:Georgia,Times New Roman,serif;display:flex}.boot-mark{background:#d4a44c;width:18px;height:18px;transform:rotate(45deg);box-shadow:0 3px #00000073}.boot-title{letter-spacing:.01em;font-size:28px}</style>
+    <script type="module" crossorigin src="./assets/index-CvvrIBih.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BNpeS7Gi.css">
   </head>
   <body>
     <div id="root">
@@ -17,5 +17,18 @@
         <div class="boot-title">Козырной Дурак</div>
       </div>
     </div>
+    <script>
+      (function () {
+        function showUpdateMessage() {
+          var root = document.getElementById('root')
+          if (!root || root.getAttribute('data-ready') === '1') return
+          root.innerHTML = '<div id="boot" role="alert" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:#0e1714;color:#f6e2a0;font-family:Georgia,Times New Roman,serif;text-align:center"><div style="font-size:28px;margin-bottom:12px">Козырной Дурак</div><p style="max-width:28em;line-height:1.4;margin:0">Не удалось запустить игру. Обновите Android System WebView в Google Play и откройте игру снова.</p></div>'
+        }
+        window.addEventListener('error', function () {
+          window.setTimeout(showUpdateMessage, 50)
+        })
+        window.setTimeout(showUpdateMessage, 8000)
+      })()
+    </script>
   </body>
 </html>
