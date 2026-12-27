@@ -1,0 +1,725 @@
+/* Wave 36 shop art pack assets: SVG as CSS variables (data:URI). */
+:root{
+  --w36-wood: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'160'%20height%3D'160'%20viewBox%3D'0%200%20160%20160'%3E%3Crect%20width%3D'160'%20height%3D'160'%20fill%3D'%23462c1c'%2F%3E%3Cg%20fill%3D'none'%20stroke-linecap%3D'butt'%3E%3Cpath%20d%3D'M0%206%20C40%204%2040%209%2080%209%20C120%209%20120%204%20160%206'%20stroke%3D'%233e2618'%20stroke-width%3D'5'%2F%3E%3Cpath%20d%3D'M0%2020%20C35%2023%2045%2017%2080%2018%20C115%2019%20125%2023%20160%2020'%20stroke%3D'%23523520'%20stroke-width%3D'4'%2F%3E%3Cpath%20d%3D'M0%2036%20C40%2034%2040%2039%2080%2038%20C120%2037%20120%2034%20160%2036'%20stroke%3D'%233c2517'%20stroke-width%3D'6'%2F%3E%3Cpath%20d%3D'M0%2054%20C45%2057%2045%2051%2080%2052%20C115%2053%20115%2057%20160%2054'%20stroke%3D'%23563821'%20stroke-width%3D'5'%2F%3E%3Cpath%20d%3D'M0%2072%20C40%2070%2040%2075%2080%2074%20C120%2073%20120%2070%20160%2072'%20stroke%3D'%233e2718'%20stroke-width%3D'4'%2F%3E%3Cpath%20d%3D'M0%2088%20C35%2091%2045%2085%2080%2086%20C115%2087%20125%2091%20160%2088'%20stroke%3D'%235a3a22'%20stroke-width%3D'4'%2F%3E%3Cpath%20d%3D'M0%20106%20C40%20103%2040%20109%2080%20108%20C120%20107%20120%20103%20160%20106'%20stroke%3D'%233a2416'%20stroke-width%3D'5'%2F%3E%3Cpath%20d%3D'M0%20124%20C45%20127%2045%20121%2080%20122%20C115%20123%20115%20127%20160%20124'%20stroke%3D'%2352341f'%20stroke-width%3D'5'%2F%3E%3Cpath%20d%3D'M0%20142%20C40%20140%2040%20145%2080%20144%20C120%20143%20120%20140%20160%20142'%20stroke%3D'%233d2617'%20stroke-width%3D'4'%2F%3E%3Cpath%20d%3D'M0%20156%20C40%20154%2040%20158%2080%20157%20C120%20156%20120%20154%20160%20156'%20stroke%3D'%234e321e'%20stroke-width%3D'3'%2F%3E%3C%2Fg%3E%3Cg%20fill%3D'none'%20stroke%3D'%233a2416'%20stroke-width%3D'0.75'%20opacity%3D'0.7'%3E%3Cpath%20d%3D'M0%2012%20C40%2010%2040%2015%2080%2014%20C120%2013%20120%2010%20160%2012'%2F%3E%3Cpath%20d%3D'M0%2028%20C40%2031%2040%2025%2080%2026%20C120%2027%20120%2031%20160%2028'%2F%3E%3Cpath%20d%3D'M0%2044%20C40%2042%2040%2047%2080%2046%20C120%2045%20120%2042%20160%2044'%2F%3E%3Cpath%20d%3D'M0%2063%20C40%2065%2040%2060%2080%2061%20C120%2062%20120%2065%20160%2063'%2F%3E%3Cpath%20d%3D'M0%2080%20C40%2078%2040%2083%2080%2082%20C120%2081%20120%2078%20160%2080'%2F%3E%3Cpath%20d%3D'M0%2097%20C40%2099%2040%2094%2080%2095%20C120%2096%20120%2099%20160%2097'%2F%3E%3Cpath%20d%3D'M0%20115%20C40%20113%2040%20118%2080%20117%20C120%20116%20120%20113%20160%20115'%2F%3E%3Cpath%20d%3D'M0%20133%20C40%20135%2040%20130%2080%20131%20C120%20132%20120%20135%20160%20133'%2F%3E%3Cpath%20d%3D'M0%20150%20C40%20148%2040%20153%2080%20152%20C120%20151%20120%20148%20160%20150'%2F%3E%3C%2Fg%3E%3Cg%20fill%3D'none'%20stroke%3D'%235a3a22'%20stroke-width%3D'0.6'%20stroke-dasharray%3D'9%207%204%2011'%20opacity%3D'0.55'%3E%3Cpath%20d%3D'M0%2016%20C40%2018%2040%2014%2080%2015%20C120%2016%20120%2018%20160%2016'%2F%3E%3Cpath%20d%3D'M0%2048%20C40%2046%2040%2050%2080%2049%20C120%2048%20120%2046%20160%2048'%2F%3E%3Cpath%20d%3D'M0%2084%20C40%2086%2040%2082%2080%2083%20C120%2084%20120%2086%20160%2084'%2F%3E%3Cpath%20d%3D'M0%20119%20C40%20117%2040%20121%2080%20120%20C120%20119%20120%20117%20160%20119'%2F%3E%3Cpath%20d%3D'M0%20147%20C40%20149%2040%20145%2080%20146%20C120%20147%20120%20149%20160%20147'%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D'%233a2416'%20stroke-width%3D'0.6'%20opacity%3D'0.5'%3E%3Cpath%20d%3D'M12%208h10M48%2023h14M104%2015h9M136%2031h12M22%2041h15M74%2057h11M128%2049h14M18%2068h9M62%2076h16M114%2070h10M34%2092h13M88%20102h15M142%2094h11M14%20111h12M68%20128h14M122%20118h10M28%20139h16M96%20146h12M140%20154h10'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  --w36-felt: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'96'%20height%3D'96'%20viewBox%3D'0%200%2096%2096'%3E%3Cdefs%3E%3Cpattern%20id%3D'w'%20width%3D'8'%20height%3D'8'%20patternUnits%3D'userSpaceOnUse'%3E%3Crect%20width%3D'8'%20height%3D'8'%20fill%3D'%23532129'%2F%3E%3Cpath%20d%3D'M0%201h4M4%203h4M0%205h4M4%207h4'%20stroke%3D'%235c262f'%20stroke-width%3D'0.9'%2F%3E%3Cpath%20d%3D'M4%201h4M0%203h4M4%205h4M0%207h4'%20stroke%3D'%234c1e25'%20stroke-width%3D'0.9'%2F%3E%3Cpath%20d%3D'M1%200v4M5%204v4M3%204v4M7%200v4'%20stroke%3D'%234a1d24'%20stroke-width%3D'0.6'%20opacity%3D'0.55'%2F%3E%3C%2Fpattern%3E%3Cpattern%20id%3D'g'%20width%3D'24'%20height%3D'24'%20patternUnits%3D'userSpaceOnUse'%3E%3Cpath%20d%3D'M2%205l4%202M14%203l5%201M8%2012l4-1M19%2015l3%202M3%2019l5-1M13%2021l4%201'%20stroke%3D'%235e2730'%20stroke-width%3D'0.65'%20opacity%3D'0.55'%2F%3E%3Cpath%20d%3D'M6%208l3%202M17%207l3-2M1%2014l4%201M11%2017l3-2M20%2022l3-1'%20stroke%3D'%234a1d24'%20stroke-width%3D'0.65'%20opacity%3D'0.6'%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D'96'%20height%3D'96'%20fill%3D'url(%23w)'%2F%3E%3Crect%20width%3D'96'%20height%3D'96'%20fill%3D'url(%23g)'%2F%3E%3C%2Fsvg%3E");
+  --w36-edge: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'400'%20height%3D'28'%20viewBox%3D'0%200%20400%2028'%20preserveAspectRatio%3D'none'%3E%3Cdefs%3E%3Cpattern%20id%3D'f'%20width%3D'20'%20height%3D'8'%20patternUnits%3D'userSpaceOnUse'%3E%3Cpath%20d%3D'M0%204L5%201L10%204L5%207ZM10%204L15%201L20%204L15%207Z'%20fill%3D'none'%20stroke%3D'%235c3f14'%20stroke-width%3D'0.7'%2F%3E%3Ccircle%20cx%3D'5'%20cy%3D'4'%20r%3D'0.9'%20fill%3D'%23dcc072'%2F%3E%3Ccircle%20cx%3D'15'%20cy%3D'4'%20r%3D'0.9'%20fill%3D'%23664718'%2F%3E%3Cpath%20d%3D'M0%200.5h20M0%207.5h20'%20stroke%3D'%234a310e'%20stroke-width%3D'0.6'%2F%3E%3C%2Fpattern%3E%3Cpattern%20id%3D'sh'%20width%3D'8'%20height%3D'6'%20patternUnits%3D'userSpaceOnUse'%3E%3Cpath%20d%3D'M0%206L6%200M4%206L8%202'%20stroke%3D'%23140a06'%20stroke-width%3D'0.7'%20opacity%3D'0.35'%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20y%3D'0'%20width%3D'400'%20height%3D'2'%20fill%3D'%232b1a10'%2F%3E%3Crect%20y%3D'2'%20width%3D'400'%20height%3D'2.5'%20fill%3D'%23d9ba6a'%2F%3E%3Crect%20y%3D'4.5'%20width%3D'400'%20height%3D'4.5'%20fill%3D'%23b8903c'%2F%3E%3Cpath%20d%3D'M0%206.5h400'%20stroke%3D'%2375531c'%20stroke-width%3D'0.6'%2F%3E%3Crect%20y%3D'9'%20width%3D'400'%20height%3D'8'%20fill%3D'%23a17a2c'%2F%3E%3Crect%20y%3D'9'%20width%3D'400'%20height%3D'8'%20fill%3D'url(%23f)'%2F%3E%3Crect%20y%3D'17'%20width%3D'400'%20height%3D'3'%20fill%3D'%23825f1e'%2F%3E%3Crect%20y%3D'20'%20width%3D'400'%20height%3D'1.5'%20fill%3D'%232b190f'%2F%3E%3Crect%20y%3D'21.5'%20width%3D'400'%20height%3D'2.5'%20fill%3D'%231a0e08'%20opacity%3D'0.58'%2F%3E%3Crect%20y%3D'24'%20width%3D'400'%20height%3D'2'%20fill%3D'%231a0e08'%20opacity%3D'0.34'%2F%3E%3Crect%20y%3D'26'%20width%3D'400'%20height%3D'2'%20fill%3D'%231a0e08'%20opacity%3D'0.14'%2F%3E%3Crect%20y%3D'21.5'%20width%3D'400'%20height%3D'6.5'%20fill%3D'url(%23sh)'%2F%3E%3C%2Fsvg%3E");
+  --w36-tag: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'72'%20height%3D'40'%20viewBox%3D'0%200%2072%2040'%3E%3Cpath%20d%3D'M18%206%20L69%206%20L69%2037%20L18%2037%20L9%2027%20L9%2016%20Z'%20fill%3D'%231f140d'%20opacity%3D'0.28'%2F%3E%3Cpath%20fill-rule%3D'evenodd'%20d%3D'M16%204%20L67%204%20L67%2035%20L16%2035%20L7%2025%20L7%2014%20Z%20M15%2016.5%20A3%203%200%201%200%2015%2022.5%20A3%203%200%201%200%2015%2016.5%20Z'%20fill%3D'%23efe2c2'%20stroke%3D'%232c1e15'%20stroke-width%3D'1.1'%20stroke-linejoin%3D'miter'%2F%3E%3Cpath%20d%3D'M17%207%20L64%207%20L64%2032%20L17%2032%20L10%2024.5%20L10%2014.5%20Z'%20fill%3D'none'%20stroke%3D'%236b5239'%20stroke-width%3D'0.65'%2F%3E%3Cpath%20d%3D'M22%209.5%20L61.5%209.5%20L61.5%2029.5%20L22%2029.5%20Z'%20fill%3D'none'%20stroke%3D'%23c4b087'%20stroke-width%3D'0.6'%2F%3E%3Cpath%20d%3D'M22%209.5h3v3M61.5%209.5h-3v3M22%2029.5h3v-3M61.5%2029.5h-3v-3'%20fill%3D'none'%20stroke%3D'%234a3524'%20stroke-width%3D'0.65'%2F%3E%3Cpath%20d%3D'M16%2033.2h49M65.2%206v27'%20stroke%3D'%23d5c39c'%20stroke-width%3D'1'%2F%3E%3Cpath%20d%3D'M58%2032.5l2%202M61%2032.5l2%202M64%2032.5l2%202M64.5%2028l2%202M64.5%2025l2%202'%20stroke%3D'%237d6447'%20stroke-width%3D'0.55'%2F%3E%3Ccircle%20cx%3D'15'%20cy%3D'19.5'%20r%3D'4.2'%20fill%3D'none'%20stroke%3D'%239e7830'%20stroke-width%3D'1.1'%2F%3E%3Ccircle%20cx%3D'15'%20cy%3D'19.5'%20r%3D'3.1'%20fill%3D'none'%20stroke%3D'%232c1e15'%20stroke-width%3D'0.7'%2F%3E%3Cpath%20d%3D'M12.5%2018.8%20C8%2017.5%204.5%2019.5%201%2018.2'%20fill%3D'none'%20stroke%3D'%23b89e72'%20stroke-width%3D'2'%20stroke-linecap%3D'round'%2F%3E%3Cpath%20d%3D'M12.5%2018.8%20C8%2017.5%204.5%2019.5%201%2018.2'%20fill%3D'none'%20stroke%3D'%233a281c'%20stroke-width%3D'0.9'%20stroke-linecap%3D'round'%20stroke-dasharray%3D'2.2%201.8'%2F%3E%3Cpath%20d%3D'M12.2%2020.5%20C7.5%2022%204%2020.8%201%2022'%20fill%3D'none'%20stroke%3D'%239e845a'%20stroke-width%3D'1.4'%20stroke-linecap%3D'round'%2F%3E%3Cpath%20d%3D'M12.2%2020.5%20C7.5%2022%204%2020.8%201%2022'%20fill%3D'none'%20stroke%3D'%232c1e15'%20stroke-width%3D'0.7'%20stroke-linecap%3D'round'%20stroke-dasharray%3D'1.8%202'%2F%3E%3C%2Fsvg%3E");
+  --w36-leather: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'80'%20height%3D'80'%20viewBox%3D'0%200%2080%2080'%3E%3Cdefs%3E%3Cpattern%20id%3D'p'%20width%3D'20'%20height%3D'20'%20patternUnits%3D'userSpaceOnUse'%3E%3Crect%20width%3D'20'%20height%3D'20'%20fill%3D'%232a1e17'%2F%3E%3Cpath%20d%3D'M1%203%20Q4%201%207%203%20Q8%206%205%208%20Q2%208%201%205%20Z'%20fill%3D'%2331231a'%20stroke%3D'%23241a14'%20stroke-width%3D'0.6'%2F%3E%3Cpath%20d%3D'M9%202%20Q13%201%2016%204%20Q16%207%2012%208%20Q9%207%209%204%20Z'%20fill%3D'%232e2119'%20stroke%3D'%23241a14'%20stroke-width%3D'0.6'%2F%3E%3Cpath%20d%3D'M17%201%20Q19%202%2020%205%20L20%208%20Q17%208%2017%205%20Z'%20fill%3D'%2333251b'%20stroke%3D'%23241a14'%20stroke-width%3D'0.5'%2F%3E%3Cpath%20d%3D'M0%2010%20Q3%209%206%2011%20Q7%2015%204%2017%20Q1%2016%200%2013%20Z'%20fill%3D'%232d2018'%20stroke%3D'%23241a14'%20stroke-width%3D'0.6'%2F%3E%3Cpath%20d%3D'M7%2010%20Q11%208%2014%2011%20Q15%2015%2011%2017%20Q7%2016%207%2012%20Z'%20fill%3D'%2333251b'%20stroke%3D'%23241a14'%20stroke-width%3D'0.6'%2F%3E%3Cpath%20d%3D'M15%2010%20Q18%209%2020%2012%20L20%2016%20Q17%2017%2015%2014%20Z'%20fill%3D'%232f2219'%20stroke%3D'%23241a14'%20stroke-width%3D'0.6'%2F%3E%3Cpath%20d%3D'M3%2018%20Q7%2017%2010%2020%20L3%2020%20Z'%20fill%3D'%2330221a'%20stroke%3D'%23241a14'%20stroke-width%3D'0.5'%2F%3E%3Cpath%20d%3D'M12%2018%20Q16%2017%2019%2020%20L12%2020%20Z'%20fill%3D'%232c1f17'%20stroke%3D'%23241a14'%20stroke-width%3D'0.5'%2F%3E%3Ccircle%20cx%3D'4'%20cy%3D'5'%20r%3D'0.45'%20fill%3D'%23241a14'%2F%3E%3Ccircle%20cx%3D'12'%20cy%3D'4'%20r%3D'0.4'%20fill%3D'%2333251b'%2F%3E%3Ccircle%20cx%3D'11'%20cy%3D'13'%20r%3D'0.45'%20fill%3D'%23241a14'%2F%3E%3Ccircle%20cx%3D'18'%20cy%3D'13'%20r%3D'0.4'%20fill%3D'%23241a14'%2F%3E%3C%2Fpattern%3E%3Cpattern%20id%3D'c'%20width%3D'40'%20height%3D'40'%20patternUnits%3D'userSpaceOnUse'%3E%3Cpath%20d%3D'M0%2014%20L12%2017%20L26%2012%20L40%2014'%20fill%3D'none'%20stroke%3D'%23241a14'%20stroke-width%3D'0.65'%20opacity%3D'0.55'%2F%3E%3Cpath%20d%3D'M18%200%20L15%2013%20L21%2027%20L18%2040'%20fill%3D'none'%20stroke%3D'%23241a14'%20stroke-width%3D'0.6'%20opacity%3D'0.45'%2F%3E%3Cpath%20d%3D'M4%2028l4%202M28%206l5-2M32%2032l4%202M10%206l3%202'%20stroke%3D'%2333251b'%20stroke-width%3D'0.6'%20opacity%3D'0.5'%2F%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D'80'%20height%3D'80'%20fill%3D'url(%23p)'%2F%3E%3Crect%20width%3D'80'%20height%3D'80'%20fill%3D'url(%23c)'%2F%3E%3C%2Fsvg%3E");
+  --w36-seal: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'48'%20height%3D'48'%20viewBox%3D'0%200%2048%2048'%3E%3Cpath%20d%3D'M25%206%20C31%205.5%2036%208%2039.5%2012%20C43%2016%2044.5%2021%2043.5%2026.5%20C42.5%2032%2040.5%2036.5%2036%2040%20C31.5%2043.5%2025.5%2044.5%2020%2043.5%20C14.5%2042.5%2010%2039%207.5%2034%20C5%2029%205.5%2022.5%207.5%2017%20C9.5%2011.5%2014%207.5%2019.5%206.5%20Z'%20fill%3D'%231a0608'%20opacity%3D'0.35'%2F%3E%3Cpath%20d%3D'M23.5%204.5%20C29.5%204%2034.5%206.5%2038%2010.5%20C41.5%2014.5%2043%2019.5%2042%2025%20C41%2030.5%2039%2035%2034.5%2038.5%20C30%2042%2024%2043%2018.5%2042%20C13%2041%208.5%2037.5%206%2032.5%20C3.5%2027.5%204%2021%206%2015.5%20C8%2010%2012.5%206%2018%205%20Z'%20fill%3D'%2363171e'%20stroke%3D'%2326070a'%20stroke-width%3D'1.1'%2F%3E%3Ccircle%20cx%3D'23.5'%20cy%3D'23.5'%20r%3D'16.5'%20fill%3D'%2382212a'%20stroke%3D'%2333090e'%20stroke-width%3D'1'%2F%3E%3Cpath%20d%3D'M12%2013%20A16%2016%200%200%201%2033%2011'%20fill%3D'none'%20stroke%3D'%23a3333d'%20stroke-width%3D'1.2'%20stroke-linecap%3D'round'%2F%3E%3Cpath%20d%3D'M35%2034%20A16%2016%200%200%201%2013%2035'%20fill%3D'none'%20stroke%3D'%23400c11'%20stroke-width%3D'1.4'%20stroke-linecap%3D'round'%2F%3E%3Ccircle%20cx%3D'23.5'%20cy%3D'23.5'%20r%3D'13'%20fill%3D'%236b1921'%20stroke%3D'%232b080c'%20stroke-width%3D'0.9'%2F%3E%3Cg%20stroke%3D'%233b0b10'%20stroke-width%3D'0.7'%3E%3Cpath%20d%3D'M23.5%2011.5v2M23.5%2033.5v2M11.5%2023.5h2M33.5%2023.5h2M15%2015l1.4%201.4M30.6%2030.6l1.4%201.4M32%2015l-1.4%201.4M16.4%2030.6L15%2032M19%2012.4l.6%201.8M27.4%2032.8l.6%201.8M28%2012.4l-.6%201.8M19.6%2032.8l-.6%201.8M12.4%2019l1.8.6M32.8%2027.4l1.8.6M12.4%2028l1.8-.6M32.8%2019.6l1.8-.6'%2F%3E%3C%2Fg%3E%3Cpath%20d%3D'M23.5%2013.5%20L26.2%2020.8%20L33.5%2023.5%20L26.2%2026.2%20L23.5%2033.5%20L20.8%2026.2%20L13.5%2023.5%20L20.8%2020.8%20Z'%20fill%3D'%23962b35'%20stroke%3D'%23240609'%20stroke-width%3D'0.9'%20stroke-linejoin%3D'miter'%2F%3E%3Cpath%20d%3D'M23.5%2013.5%20L26.2%2020.8%20L23.5%2023.5%20Z%20M33.5%2023.5%20L26.2%2026.2%20L23.5%2023.5%20Z%20M23.5%2033.5%20L20.8%2026.2%20L23.5%2023.5%20Z%20M13.5%2023.5%20L20.8%2020.8%20L23.5%2023.5%20Z'%20fill%3D'%234a0f15'%2F%3E%3Ccircle%20cx%3D'23.5'%20cy%3D'23.5'%20r%3D'1.7'%20fill%3D'%23a83842'%20stroke%3D'%23240609'%20stroke-width%3D'0.7'%2F%3E%3C%2Fsvg%3E");
+  --w36-bracket: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'32'%20height%3D'32'%20viewBox%3D'0%200%2032%2032'%3E%3Cpath%20d%3D'M1%201%20H30%20V6%20H22%20C14%206%206%2014%206%2022%20V30%20H1%20Z'%20fill%3D'%23a88030'%20stroke%3D'%2326180d'%20stroke-width%3D'1'%20stroke-linejoin%3D'miter'%2F%3E%3Cpath%20d%3D'M2.2%202.2%20H28.8%20V4.2%20H19%20C11.5%204.2%204.2%2011.5%204.2%2019%20V28.8%20H2.2%20Z'%20fill%3D'%23cfa954'%2F%3E%3Cpath%20d%3D'M6%2021%20C6%2013%2013%206%2021%206%20C18%209%2016%2012%2016%2015%20C16%2016.8%2014.5%2018%2012.8%2017.5%20C11.5%2017%2011%2015.5%2012%2014.5%20C12.8%2013.7%2014%2014%2014.2%2015'%20fill%3D'none'%20stroke%3D'%2326180d'%20stroke-width%3D'1'%20stroke-linecap%3D'round'%2F%3E%3Cpath%20d%3D'M6%2017.5%20C9%2013%2013%209%2017.5%206'%20fill%3D'none'%20stroke%3D'%235e4014'%20stroke-width%3D'0.8'%2F%3E%3Cpath%20d%3D'M7.5%2010.5%20L10.5%207.5%20M8.5%2013%20L13%208.5%20M10.5%2014%20L14%2010.5'%20stroke%3D'%234a310e'%20stroke-width%3D'0.65'%2F%3E%3Cpath%20d%3D'M24%203.5%20H29%20M3.5%2024%20V29'%20stroke%3D'%235e4014'%20stroke-width%3D'0.6'%2F%3E%3Ccircle%20cx%3D'26.5'%20cy%3D'3.5'%20r%3D'1.3'%20fill%3D'%23dec070'%20stroke%3D'%2326180d'%20stroke-width%3D'0.7'%2F%3E%3Ccircle%20cx%3D'3.5'%20cy%3D'26.5'%20r%3D'1.3'%20fill%3D'%23dec070'%20stroke%3D'%2326180d'%20stroke-width%3D'0.7'%2F%3E%3Ccircle%20cx%3D'4.2'%20cy%3D'4.2'%20r%3D'1.6'%20fill%3D'%23dec070'%20stroke%3D'%2326180d'%20stroke-width%3D'0.75'%2F%3E%3Ccircle%20cx%3D'4.2'%20cy%3D'4.2'%20r%3D'0.5'%20fill%3D'%2326180d'%2F%3E%3C%2Fsvg%3E");
+}
+
+/* «Козырной Дурак» — Wave 36: лавка-прилавок (Визуал и UI)
+   Лёгкий CSS-пак: без JS-наблюдателей, без фильтров, без :has()/@layer/@container/color-mix()/dvh.
+   Текстуры встроены как data:URI (работают под любым base path, включая /vk-durak-roguelike/).
+   Не трогает переходы экранов. */
+
+/* ---------- Общий вид прилавка ---------- */
+.shop-shell .shop-velvet-shelf {
+  position: relative !important;
+  background-color: #4d1f27 !important;
+  background-image: var(--w36-felt, none), linear-gradient(#5a2630, #431a22) !important;
+  background-size: 96px 96px, auto !important;
+  border: 2px solid #2a160c !important;
+  border-top: 3px solid #b08a45 !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 0 0 1px rgba(214, 176, 104, 0.35), inset 0 10px 18px rgba(0, 0, 0, 0.28), 0 5px 0 #2a160c !important;
+}
+.shop-shell .shop-brass-shelf {
+  position: relative !important;
+  background-color: #4a2e1a !important;
+  background-image: var(--w36-wood, none), linear-gradient(#5a3a22, #3a2416) !important;
+  background-size: 160px 160px, auto !important;
+  border: 2px solid #24140a !important;
+  border-top: 3px solid #c39a52 !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 0 0 1px rgba(214, 176, 104, 0.3), 0 5px 0 #24140a !important;
+}
+.shop-shell .shop-carousel.has-shop-rack {
+  background-color: #261b14 !important;
+  background-image: var(--w36-leather, none) !important;
+  background-size: 80px 80px !important;
+  border: 1px solid #120c08 !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(214, 176, 104, 0.25) !important;
+}
+
+/* Ценники-бирки */
+.shop-shell .price-pill {
+  background-color: transparent !important;
+  background-image: var(--w36-tag, none) !important;
+  background-repeat: no-repeat !important;
+  background-size: 100% 100% !important;
+  background-position: 0 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+  color: #2a1a08 !important;
+  padding: 3px 6px 3px 16px !important;
+  min-width: 58px !important;
+  height: 28px !important;
+  text-align: center !important;
+  z-index: 5 !important;
+}
+.shop-shell .price-pill .coin-amount { font-weight: 700 !important; justify-content: center !important; }
+/* запасной вид бирки, если переменная не задана */
+.shop-shell .price-pill { outline: 0; }
+
+/* Продано */
+.shop-shell .collectible.sold { opacity: 0.5 !important; filter: none !important; }
+
+/* ================= Десктоп ≥ 820px ================= */
+@media (min-width: 820px) and (min-height: 520px) {
+  .shop-shell { padding-top: 6px !important; padding-bottom: 6px !important; }
+  .shop-shell > header { padding: 0 !important; min-height: 0 !important; }
+  .shop-shell > header p { font-size: 12px !important; line-height: 15px !important; margin: 0 !important; }
+  .shop-shell > header h2 { font-size: 24px !important; line-height: 28px !important; }
+
+  .shop-shell .shop-scroll {
+    flex: 1 1 auto !important; min-height: 0 !important; height: auto !important;
+    margin: 0 !important; overflow: hidden !important;
+    display: flex !important; flex-direction: column !important;
+  }
+  .shop-shell .shop-scroll > div:first-child { flex: 0 0 auto !important; height: auto !important; min-height: 0 !important; }
+  .shop-shell .shop-scroll > .shop-velvet-shelf { flex: 1 1 auto !important; min-height: 0 !important; }
+  .shop-shell .shop-scroll > .shop-brass-shelf { flex: 0 0 auto !important; }
+
+  /* --- компактный лоток джокеров --- */
+  .shop-shell .shop-rack-head { height: 16px !important; line-height: 16px !important; margin: 2px 0 2px !important; font-size: 12px !important; }
+  .shop-shell .shop-carousel.has-shop-rack,
+  .shop-shell .shop-rack { height: auto !important; min-height: 0 !important; max-height: none !important; }
+  .shop-shell .shop-rack {
+    display: grid !important; grid-template-columns: repeat(var(--joker-slots, 5), minmax(0, 1fr)) !important;
+    grid-template-rows: auto !important; align-items: start !important;
+    padding: 5px 6px 5px !important;
+  }
+  .shop-shell .shop-rack .shop-rack-slot {
+    height: auto !important; min-height: 0 !important; max-height: none !important;
+    display: flex !important; flex-direction: row !important; align-items: center !important; justify-content: center !important;
+    overflow: visible !important; padding: 0 4px !important;
+  }
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact,
+  .shop-shell .shop-rack .shop-rack-slot > .rack-slot {
+    height: 70px !important; min-height: 70px !important; max-height: 70px !important;
+    width: 118px !important; flex: 0 0 118px !important; max-width: 118px !important;
+  }
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact .collectible-art { height: 40px !important; max-height: 40px !important; }
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact .collectible-art img { max-height: 40px !important; }
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact .collectible-title { font-size: 11px !important; line-height: 13px !important; }
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions,
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions.spacer {
+    position: static !important; inset: auto !important;
+    display: flex !important; flex-direction: column !important; align-items: stretch !important; justify-content: center !important;
+    width: 74px !important; flex: 0 0 74px !important; height: 70px !important; min-height: 0 !important;
+    margin: 0 0 0 6px !important; padding: 0 !important; background: transparent !important;
+  }
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions.spacer { visibility: hidden !important; }
+  .shop-shell .shop-rack .shop-rack-actions .btn {
+    height: 21px !important; min-height: 21px !important; padding: 0 4px !important; margin: 1px 0 !important;
+    font-size: 11px !important; line-height: 19px !important;
+  }
+  .shop-shell .shop-rack .shop-rack-actions .btn svg { width: 12px !important; height: 12px !important; }
+  .shop-shell .shop-rack-bar { display: none !important; }
+
+  /* --- витрина: крупные карты в один ряд --- */
+  .shop-shell .shop-velvet-shelf { margin-top: 8px !important; padding: 10px 10px 12px !important; display: flex !important; flex-direction: column !important; }
+  .shop-shell .shop-carousel.has-shop-offers,
+  .shop-shell .shop-offers { height: 100% !important; min-height: 0 !important; }
+  .shop-shell .shop-offers {
+    display: grid !important;
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+    grid-template-rows: minmax(0, 1fr) !important;
+    grid-auto-flow: column !important;
+    gap: 10px !important;
+    padding: 0 !important;
+    align-items: stretch !important;
+  }
+  .shop-shell .shop-offers > div { display: flex !important; height: auto !important; min-height: 0 !important; width: auto !important; }
+  .shop-shell .shop-offers .collectible {
+    width: 100% !important; height: auto !important; min-height: 0 !important; max-height: none !important;
+    padding: 4px !important; margin: 0 !important;
+    background-color: #f1e6cc !important;
+    border: 1px solid #1b1815 !important; border-radius: 7px !important;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.45), 0 8px 14px rgba(0, 0, 0, 0.35) !important;
+    color: #1f1a14 !important;
+  }
+  .shop-shell .shop-offers .collectible-inner {
+    display: flex !important; flex-direction: column !important; align-items: stretch !important;
+    position: relative !important;
+    width: 100% !important; height: 100% !important;
+    padding: 30px 6px 5px !important;
+    background-color: #f6eedb !important;
+    background-image: linear-gradient(#f8f1e0, #efe3c8) !important;
+    border: 1px solid rgba(90, 64, 30, 0.55) !important; border-radius: 4px !important;
+    color: #1f1a14 !important;
+    overflow: hidden !important;
+  }
+  /* верхняя служебная полоса: ромб | тип | эффект | ценник */
+  .shop-shell .shop-offers .rarity-gem {
+    position: absolute !important; left: 8px !important; top: 9px !important; right: auto !important;
+    width: 12px !important; height: 12px !important; margin: 0 !important;
+  }
+  .shop-shell .shop-offers .collectible-kind {
+    position: absolute !important; left: 27px !important; top: 6px !important;
+    height: 18px !important; line-height: 16px !important; margin: 0 !important; padding: 0 5px !important;
+    font-size: 9px !important; max-width: 52px !important; overflow: hidden !important;
+    background: #2b2118 !important; color: #f3e6bb !important; border-color: rgba(120, 90, 40, 0.6) !important;
+  }
+  .shop-shell .shop-offers .effect-badge {
+    position: absolute !important; left: auto !important; right: 66px !important; top: 6px !important;
+    height: 18px !important; line-height: 14px !important; padding: 1px 4px !important; margin: 0 !important;
+    font-size: 10px !important; white-space: nowrap !important; max-width: 58px !important; overflow: hidden !important;
+  }
+  .shop-shell .shop-offers .price-pill {
+    position: absolute !important; right: 4px !important; top: 2px !important; left: auto !important;
+  }
+  .shop-shell .shop-offers .collectible-art {
+    flex: 0 0 auto !important; align-self: center !important;
+    width: 104px !important; height: 104px !important; max-width: 100% !important; max-height: 104px !important;
+    margin: 2px 0 4px !important; overflow: visible !important;
+  }
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg { width: 100% !important; height: 100% !important; max-height: 104px !important; object-fit: contain !important; }
+  .shop-shell .shop-offers .collectible-title {
+    flex: 0 0 auto !important; padding: 0 !important; margin: 0 0 2px !important;
+    text-align: center !important; font-size: 14px !important; line-height: 16px !important;
+    color: #231a10 !important; width: auto !important;
+  }
+  .shop-shell .shop-offers .collectible-text {
+    flex: 1 1 auto !important; min-height: 0 !important;
+    padding: 0 2px !important; margin: 0 0 4px !important;
+    text-align: center !important; font-size: 11px !important; line-height: 13.5px !important;
+    color: #2c241a !important; width: auto !important; overflow: hidden !important;
+  }
+  .shop-shell .shop-offers .collectible-buy {
+    flex: 0 0 34px !important; position: relative !important;
+    width: auto !important; margin: auto 0 0 !important; height: 34px !important; min-height: 34px !important;
+    border-radius: 5px !important;
+  }
+
+  /* --- нижняя полка: ваучер + бустеры --- */
+  .shop-shell .shop-brass-shelf {
+    margin-top: 8px !important; padding: 8px 10px 10px !important;
+    display: grid !important; grid-template-columns: 150px repeat(4, minmax(0, 1fr)) !important;
+    gap: 10px !important; align-items: stretch !important;
+  }
+  .shop-shell .shop-brass-shelf .voucher-pedestal { display: flex !important; width: auto !important; padding: 0 !important; margin: 0 !important; }
+  .shop-shell .shop-brass-shelf .shop-packs { display: contents !important; }
+  .shop-shell .shop-brass-shelf .collectible {
+    width: 100% !important; height: 150px !important; min-height: 0 !important; max-height: 150px !important;
+    margin: 0 !important; padding: 4px !important;
+  }
+  .shop-shell .shop-packs .collectible {
+    background-color: #efe2c2 !important; border: 1px solid #1b1815 !important; border-radius: 4px 4px 9px 9px !important;
+    box-shadow: inset 0 7px 0 rgba(120, 80, 30, 0.16), 0 4px 0 rgba(0, 0, 0, 0.45) !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible-inner {
+    display: flex !important; flex-direction: column !important; align-items: stretch !important;
+    position: relative !important; width: 100% !important; height: 100% !important;
+    padding: 26px 6px 4px !important; overflow: hidden !important;
+  }
+  .shop-shell .shop-brass-shelf .price-pill { position: absolute !important; right: 3px !important; top: 0 !important; left: auto !important; height: 24px !important; min-width: 52px !important; }
+  .shop-shell .voucher-pedestal .rarity-gem { position: absolute !important; left: 7px !important; top: 6px !important; right: auto !important; }
+  .shop-shell .shop-brass-shelf .collectible-title {
+    order: 1 !important; flex: 0 0 auto !important; text-align: center !important; padding: 0 0 0 0 !important; margin: 0 !important;
+    font-size: 13px !important; line-height: 15px !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible-art {
+    order: 2 !important; flex: 0 0 auto !important; align-self: center !important;
+    width: 50px !important; height: 50px !important; margin: 2px 0 !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible-art img,
+  .shop-shell .shop-brass-shelf .collectible-art svg { width: 100% !important; height: 100% !important; object-fit: contain !important; }
+  .shop-shell .shop-brass-shelf .collectible-text {
+    order: 3 !important; flex: 1 1 auto !important; min-height: 0 !important; text-align: center !important;
+    padding: 0 !important; margin: 0 !important; font-size: 10.5px !important; line-height: 12.5px !important; overflow: hidden !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible-buy {
+    order: 4 !important; flex: 0 0 28px !important; width: auto !important; margin: 3px 0 0 !important;
+    height: 28px !important; min-height: 28px !important; border-radius: 5px !important; position: relative !important;
+  }
+  .shop-shell .shop-packs .collectible-title { padding-right: 0 !important; }
+
+  /* --- нижняя панель в одну строку, как стойка кассы --- */
+  .shop-shell .shop-actions {
+    flex: 0 0 auto !important; height: auto !important;
+    display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; align-items: stretch !important;
+    padding: 6px 8px !important; margin-top: 6px !important;
+    background-color: #3a2416 !important; background-image: var(--w36-wood, none) !important; background-size: 160px 160px !important;
+    border-top: 3px solid #c39a52 !important; border-radius: 4px !important;
+  }
+  .shop-shell .shop-actions .shop-actions-main { flex: 3 1 0 !important; display: flex !important; margin-right: 8px !important; }
+  .shop-shell .shop-actions .shop-actions-main > .btn { flex: 1 1 0 !important; margin-right: 6px !important; height: 40px !important; }
+  .shop-shell .shop-actions .shop-actions-main > .btn:last-child { margin-right: 0 !important; }
+  .shop-shell .shop-actions .shop-next-round { flex: 1.1 1 0 !important; width: auto !important; margin: 0 !important; height: 40px !important; }
+}
+
+/* 1280×720 и ниже по высоте: ещё компактнее */
+@media (min-width: 820px) and (min-height: 520px) and (max-height: 760px) {
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact,
+  .shop-shell .shop-rack .shop-rack-slot > .rack-slot { height: 62px !important; min-height: 62px !important; max-height: 62px !important; }
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions { height: 62px !important; }
+  .shop-shell .shop-offers .collectible-art { width: 84px !important; height: 84px !important; max-height: 84px !important; }
+  .shop-shell .shop-offers .collectible-art img { max-height: 84px !important; }
+  .shop-shell .shop-brass-shelf .collectible { height: 136px !important; max-height: 136px !important; }
+  .shop-shell .shop-brass-shelf .collectible-art { width: 40px !important; height: 40px !important; }
+}
+
+/* ================= Мобильная лавка ≤ 819px ================= */
+@media (max-width: 819px) {
+  .shop-shell .shop-scroll { padding-bottom: 6px !important; }
+  /* компактный лоток */
+  .shop-shell .shop-carousel.has-shop-rack { padding: 3px !important; }
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact .rarity-gem { width: 9px !important; height: 9px !important; left: 3px !important; top: 3px !important; }
+
+  /* витрина: 2 колонки крупных карт */
+  .shop-shell .shop-velvet-shelf { padding: 8px 6px 8px !important; margin-top: 6px !important; }
+  .shop-shell .shop-offers {
+    display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-rows: 222px !important; gap: 8px !important; height: auto !important; padding: 0 !important;
+  }
+  .shop-shell .shop-offers > div { display: flex !important; height: auto !important; }
+  .shop-shell .shop-offers .collectible {
+    width: 100% !important; height: 222px !important; min-height: 222px !important; max-height: 222px !important;
+    margin: 0 !important; padding: 3px !important; transform: none !important;
+    background-color: #f1e6cc !important; border: 1px solid #1b1815 !important; border-radius: 7px !important;
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.45) !important; color: #1f1a14 !important;
+  }
+  .shop-shell .shop-offers .collectible-inner {
+    display: flex !important; flex-direction: column !important; align-items: stretch !important;
+    position: relative !important; width: 100% !important; height: 100% !important;
+    padding: 40px 5px 4px !important; overflow: hidden !important;
+    background-color: #f6eedb !important; background-image: linear-gradient(#f8f1e0, #efe3c8) !important;
+    border: 1px solid rgba(90, 64, 30, 0.55) !important; border-radius: 4px !important; color: #1f1a14 !important;
+  }
+  /* ромб — свой угол; тип и эффект — отдельная строка правее ромба */
+  .shop-shell .shop-offers .rarity-gem,
+  .shop-shell .shop-brass-shelf .rarity-gem {
+    position: absolute !important; left: 6px !important; top: 7px !important; right: auto !important;
+    width: 11px !important; height: 11px !important; margin: 0 !important;
+  }
+  .shop-shell .shop-offers .collectible-kind {
+    position: absolute !important; left: 24px !important; top: 4px !important; right: auto !important;
+    height: 17px !important; line-height: 15px !important; margin: 0 !important; padding: 0 5px !important;
+    font-size: 9px !important;
+    background: #2b2118 !important; color: #f3e6bb !important;
+  }
+  .shop-shell .shop-offers .effect-badge {
+    position: absolute !important; left: 24px !important; top: 22px !important; right: auto !important;
+    height: 16px !important; line-height: 12px !important; padding: 1px 4px !important; margin: 0 !important;
+    font-size: 9.5px !important; white-space: nowrap !important;
+  }
+  .shop-shell .shop-offers .price-pill {
+    position: absolute !important; right: 3px !important; top: 2px !important; left: auto !important;
+  }
+  .shop-shell .shop-offers .collectible-art {
+    position: relative !important; flex: 0 0 auto !important; align-self: center !important;
+    width: 64px !important; height: 64px !important; margin: 0 0 2px !important;
+    left: auto !important; top: auto !important; right: auto !important;
+  }
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg { width: 100% !important; height: 100% !important; object-fit: contain !important; }
+  .shop-shell .shop-offers .collectible-title {
+    flex: 0 0 auto !important; text-align: center !important; padding: 0 !important; margin: 0 0 1px !important;
+    font-size: 13px !important; line-height: 15px !important; color: #231a10 !important;
+  }
+  .shop-shell .shop-offers .collectible-text {
+    flex: 1 1 auto !important; min-height: 0 !important; text-align: center !important;
+    padding: 0 !important; margin: 0 0 3px !important; font-size: 10.5px !important; line-height: 12.5px !important;
+    color: #2c241a !important; overflow: hidden !important;
+  }
+  .shop-shell .shop-offers .collectible-buy {
+    flex: 0 0 38px !important; width: auto !important; margin: auto 0 0 !important; height: 38px !important; min-height: 38px !important;
+    position: relative !important; border-radius: 5px !important;
+  }
+
+  /* нижняя полка: ваучер + 4 бустера, 2 колонки */
+  .shop-shell .shop-brass-shelf {
+    margin-top: 8px !important; padding: 8px 6px !important;
+    display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important;
+  }
+  .shop-shell .shop-brass-shelf .voucher-pedestal { display: flex !important; width: auto !important; padding: 0 !important; margin: 0 !important; }
+  .shop-shell .shop-brass-shelf .shop-packs { display: contents !important; }
+  .shop-shell .shop-brass-shelf .collectible {
+    width: 100% !important; height: 176px !important; min-height: 176px !important; max-height: 176px !important;
+    margin: 0 !important; padding: 3px !important; transform: none !important;
+  }
+  .shop-shell .shop-packs .collectible {
+    border-radius: 4px 4px 9px 9px !important;
+    box-shadow: inset 0 6px 0 rgba(120, 80, 30, 0.16), 0 3px 0 rgba(0, 0, 0, 0.45) !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible-inner {
+    display: flex !important; flex-direction: column !important; align-items: stretch !important;
+    position: relative !important; width: 100% !important; height: 100% !important;
+    padding: 28px 5px 4px !important; overflow: hidden !important;
+  }
+  .shop-shell .shop-brass-shelf .price-pill { position: absolute !important; right: 3px !important; top: 1px !important; left: auto !important; height: 24px !important; min-width: 52px !important; }
+  .shop-shell .shop-brass-shelf .collectible-title { order: 1 !important; flex: 0 0 auto !important; text-align: center !important; padding: 0 !important; margin: 0 !important; font-size: 13px !important; line-height: 15px !important; }
+  .shop-shell .shop-brass-shelf .collectible-art { order: 2 !important; position: relative !important; flex: 0 0 auto !important; align-self: center !important; width: 46px !important; height: 46px !important; margin: 2px 0 !important; left: auto !important; top: auto !important; }
+  .shop-shell .shop-brass-shelf .collectible-art img, .shop-shell .shop-brass-shelf .collectible-art svg { width: 100% !important; height: 100% !important; object-fit: contain !important; }
+  .shop-shell .shop-brass-shelf .collectible-text { order: 3 !important; flex: 1 1 auto !important; min-height: 0 !important; text-align: center !important; padding: 0 !important; margin: 0 !important; font-size: 10.5px !important; line-height: 12.5px !important; overflow: hidden !important; }
+  .shop-shell .shop-brass-shelf .collectible-buy { order: 4 !important; flex: 0 0 38px !important; width: auto !important; margin: 3px 0 0 !important; height: 38px !important; min-height: 38px !important; position: relative !important; border-radius: 5px !important; }
+}
+
+/* ================= v2: правки по замерам и внешней критике ================= */
+
+/* --- Десктоп: лоток джокеров — горизонтальная мини-карта: арт слева, название и цена продажи справа --- */
+@media (min-width: 820px) and (min-height: 520px) {
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact {
+    width: 150px !important; flex: 0 0 150px !important; max-width: 150px !important;
+    height: 72px !important; min-height: 72px !important; max-height: 72px !important;
+    padding: 3px !important;
+  }
+  .shop-shell .shop-rack .shop-rack-slot > .rack-slot {
+    width: 150px !important; flex: 0 0 150px !important; max-width: 150px !important;
+    height: 72px !important; min-height: 72px !important; max-height: 72px !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .collectible-inner {
+    display: grid !important; grid-template-columns: 58px minmax(0, 1fr) !important;
+    grid-template-rows: minmax(0, 1fr) 20px !important;
+    position: relative !important; width: 100% !important; height: 100% !important;
+    padding: 2px 3px !important; overflow: hidden !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .collectible-art {
+    grid-column: 1 !important; grid-row: 1 / 3 !important; align-self: center !important; justify-self: center !important;
+    width: 54px !important; height: 54px !important; max-height: 54px !important; margin: 0 !important; overflow: hidden !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .collectible-art img,
+  .shop-shell .shop-rack .collectible.compact .collectible-art .w35-mat {
+    width: 54px !important; height: 54px !important; max-width: 54px !important; max-height: 54px !important; object-fit: contain !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .collectible-title {
+    grid-column: 2 !important; grid-row: 1 !important; position: static !important;
+    align-self: end !important; text-align: left !important; padding: 0 0 0 16px !important; margin: 0 !important;
+    font-size: 11.5px !important; line-height: 13px !important; max-height: 26px !important; overflow: hidden !important;
+    white-space: normal !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .rarity-gem {
+    position: absolute !important; left: 63px !important; top: 50% !important; margin-top: -4px !important; right: auto !important;
+    width: 9px !important; height: 9px !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .effect-badge { display: none !important; }
+  .shop-shell .shop-rack .collectible.compact .price-pill {
+    grid-column: 2 !important; grid-row: 2 !important;
+    position: static !important; justify-self: start !important; align-self: center !important;
+    min-width: 0 !important; width: auto !important; height: 18px !important; padding: 0 2px 0 12px !important;
+    margin: 0 0 0 14px !important; background-size: 100% 100% !important; font-size: 11px !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .price-pill .coin-amount { font-size: 11px !important; }
+  .shop-shell .shop-rack .collectible.compact .price-pill .coin-mark { width: 11px !important; height: 11px !important; }
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions,
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions.spacer { height: 72px !important; width: 70px !important; flex-basis: 70px !important; }
+
+  /* --- витрина: одинаковая высота карт, кнопки на одной линии --- */
+  .shop-shell .shop-offers > div { align-items: stretch !important; }
+  .shop-shell .shop-offers > div > .collectible { height: 100% !important; align-self: stretch !important; }
+  .shop-shell .shop-offers .collectible-inner { padding-top: 32px !important; }
+  .shop-shell .shop-offers .collectible-kind { left: 26px !important; max-width: none !important; white-space: nowrap !important; }
+  .shop-shell .shop-offers .effect-badge {
+    left: 6px !important; right: auto !important; top: auto !important; bottom: 45px !important;
+    max-width: none !important;
+  }
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg {
+    width: 112px !important; height: 112px !important; max-width: 112px !important; max-height: 112px !important;
+  }
+  .shop-shell .shop-offers .collectible-art .w35-mat { width: 112px !important; height: 112px !important; }
+  .shop-shell .shop-offers .collectible-buy { margin-top: auto !important; }
+
+  /* --- нижняя полка: ваучер шире, крупные бустеры --- */
+  .shop-shell .shop-brass-shelf { grid-template-columns: 190px repeat(4, minmax(0, 1fr)) !important; }
+  .shop-shell .shop-brass-shelf .collectible-art,
+  .shop-shell .shop-brass-shelf .collectible-art img,
+  .shop-shell .shop-brass-shelf .collectible-art svg,
+  .shop-shell .shop-brass-shelf .collectible-art .emblem-art {
+    width: 64px !important; height: 64px !important; max-width: 64px !important; max-height: 64px !important; object-fit: contain !important;
+  }
+  .shop-shell .shop-packs .collectible { position: relative !important; }
+  .shop-shell .shop-packs .collectible::after {
+    content: "" !important; position: absolute !important; left: 50% !important; top: -1px !important;
+    width: 22px !important; height: 22px !important; margin-left: -11px !important;
+    background: var(--w36-seal, none) center / contain no-repeat !important; pointer-events: none !important; z-index: 3 !important;
+  }
+  .shop-shell .shop-packs .collectible-inner {
+    background-image: repeating-linear-gradient(90deg, rgba(120, 70, 30, 0.07) 0 6px, rgba(255, 255, 255, 0) 6px 14px), linear-gradient(#f4e8cc, #e9d7b0) !important;
+    border: 1px solid rgba(90, 60, 25, 0.6) !important;
+    padding-top: 26px !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible-buy { width: 100% !important; }
+}
+
+@media (min-width: 820px) and (min-height: 520px) and (max-height: 760px) {
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact,
+  .shop-shell .shop-rack .shop-rack-slot > .rack-slot { height: 64px !important; min-height: 64px !important; max-height: 64px !important; }
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions { height: 64px !important; }
+  .shop-shell .shop-rack .collectible.compact .collectible-art,
+  .shop-shell .shop-rack .collectible.compact .collectible-art img { width: 46px !important; height: 46px !important; max-height: 46px !important; }
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg { width: 88px !important; height: 88px !important; max-height: 88px !important; }
+  .shop-shell .shop-brass-shelf .collectible-art,
+  .shop-shell .shop-brass-shelf .collectible-art img,
+  .shop-shell .shop-brass-shelf .collectible-art svg { width: 52px !important; height: 52px !important; max-height: 52px !important; }
+}
+
+/* --- Мобильный: крупный арт, подписи в одну строку --- */
+@media (max-width: 819px) {
+  .shop-shell .shop-offers .collectible-art {
+    width: 70px !important; height: 70px !important;
+  }
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg,
+  .shop-shell .shop-offers .collectible-art .emblem-art,
+  .shop-shell .shop-offers .collectible-art .w35-mat {
+    width: 70px !important; height: 70px !important; max-width: 70px !important; max-height: 70px !important; object-fit: contain !important;
+  }
+  .shop-shell .shop-offers .collectible-kind,
+  .shop-shell .shop-offers .effect-badge { white-space: nowrap !important; }
+  .shop-shell .shop-offers .collectible { height: 236px !important; min-height: 236px !important; max-height: 236px !important; }
+  .shop-shell .shop-offers { grid-auto-rows: 236px !important; }
+  .shop-shell .shop-brass-shelf .collectible-art,
+  .shop-shell .shop-brass-shelf .collectible-art img,
+  .shop-shell .shop-brass-shelf .collectible-art svg,
+  .shop-shell .shop-brass-shelf .collectible-art .emblem-art {
+    width: 58px !important; height: 58px !important; max-width: 58px !important; max-height: 58px !important; object-fit: contain !important;
+  }
+  .shop-shell .shop-packs .collectible::after {
+    content: "" !important; position: absolute !important; left: 50% !important; top: -1px !important;
+    width: 20px !important; height: 20px !important; margin-left: -10px !important;
+    background: var(--w36-seal, none) center / contain no-repeat !important; pointer-events: none !important; z-index: 3 !important;
+  }
+  .shop-shell .shop-packs .collectible-inner {
+    background-image: repeating-linear-gradient(90deg, rgba(120, 70, 30, 0.07) 0 6px, rgba(255, 255, 255, 0) 6px 14px), linear-gradient(#f4e8cc, #e9d7b0) !important;
+  }
+}
+
+/* v2b: перебиваем правила игры, фиксирующие арт витрины на мобильном в 30px */
+@media (max-width: 819px) {
+  .shop-shell .shop-offers .collectible .collectible-art,
+  .shop-shell .shop-offers .collectible .collectible-art.has-joker-art,
+  .shop-shell .shop-offers .collectible .collectible-art.has-shop-art,
+  .shop-shell .shop-offers .collectible .collectible-art img,
+  .shop-shell .shop-offers .collectible .collectible-art img.shop-art,
+  .shop-shell .shop-offers .collectible .collectible-art img.joker-art,
+  .shop-shell .shop-offers .collectible .collectible-art img.shuler-art,
+  .shop-shell .shop-offers .collectible .collectible-art .emblem-art {
+    width: 70px !important; min-width: 0 !important; max-width: 70px !important;
+    height: 70px !important; min-height: 0 !important; max-height: 70px !important;
+    object-fit: contain !important;
+  }
+}
+@media (max-width: 819px) and (max-height: 660px) {
+  .shop-shell .shop-offers .collectible .collectible-art,
+  .shop-shell .shop-offers .collectible .collectible-art img,
+  .shop-shell .shop-offers .collectible .collectible-art .emblem-art {
+    width: 60px !important; max-width: 60px !important; height: 60px !important; max-height: 60px !important;
+  }
+}
+
+/* v2c: у кнопки покупки в игре margin-top: -3px — она наезжала на описание; мобильный лоток: карты выходили на 4px за лоток */
+.shop-shell .collectible-buy.buy-btn { margin-top: 2px !important; }
+@media (max-width: 819px) {
+  .shop-shell .shop-rack .shop-rack-slot { overflow: visible !important; }
+  .shop-shell .shop-rack { overflow-y: visible !important; padding-bottom: 5px !important; }
+  .shop-shell .shop-carousel.has-shop-rack { overflow: visible !important; }
+}
+@media (max-width: 819px) {
+  .shop-shell .shop-offers .collectible .collectible-buy.buy-btn,
+  .shop-shell .shop-brass-shelf .collectible .collectible-buy.buy-btn { margin-top: auto !important; margin-bottom: 0 !important; }
+  .shop-shell .shop-offers .collectible .collectible-text,
+  .shop-shell .shop-brass-shelf .collectible .collectible-text { margin-bottom: 3px !important; }
+}
+
+/* v3: правки по внешней проверке */
+/* слой материала Wave 35 не должен выходить за арт (закрывал название «Сургучный штемпель») */
+.shop-shell .collectible-art .w35-mat {
+  left: 0 !important; top: 0 !important; right: auto !important; bottom: auto !important;
+  width: 100% !important; height: 100% !important; max-width: 100% !important; max-height: 100% !important;
+}
+@media (min-width: 820px) and (min-height: 520px) {
+  /* бейдж эффекта — слева от арта, не на описании */
+  .shop-shell .shop-offers .effect-badge {
+    left: 4px !important; right: auto !important; top: 40px !important; bottom: auto !important;
+    max-width: 60px !important; font-size: 9.5px !important; padding: 1px 3px !important;
+  }
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg {
+    width: 96px !important; height: 96px !important; max-width: 96px !important; max-height: 96px !important;
+  }
+}
+@media (min-width: 820px) and (min-height: 520px) and (max-height: 760px) {
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg { width: 84px !important; height: 84px !important; max-height: 84px !important; }
+}
+@media (max-width: 819px) {
+  /* лоток: дать место второй строке названия */
+  .shop-shell .shop-rack .shop-rack-slot,
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact { overflow: visible !important; }
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact { height: auto !important; min-height: 64px !important; max-height: none !important; }
+  .shop-shell .shop-rack .collectible.compact .collectible-title {
+    overflow: visible !important; max-height: none !important; -webkit-line-clamp: unset !important;
+    font-size: 9.5px !important; line-height: 11px !important;
+  }
+  .shop-shell .shop-rack, .shop-shell .shop-carousel.has-shop-rack { height: auto !important; max-height: none !important; }
+}
+
+/* Wave 36: compact desktop offers and wrapping joker names. */
+@media (min-width: 820px) and (min-height: 520px) and (max-height: 750px) {
+  .shop-shell .shop-velvet-shelf {
+    margin-top: 4px !important;
+    padding: 6px 8px 6px !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible {
+    height: 122px !important;
+    max-height: 122px !important;
+  }
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg,
+  .shop-shell .shop-offers .collectible-art .emblem-art,
+  .shop-shell .shop-offers .collectible-art .w35-mat {
+    max-height: 38px !important;
+    width: 38px !important;
+    height: 38px !important;
+  }
+  .shop-shell .shop-offers .collectible-inner {
+    padding: 24px 6px 4px !important;
+    gap: 1px !important;
+  }
+  .shop-shell .shop-offers .collectible-title {
+    font-size: 12px !important;
+    line-height: 1.12 !important;
+    margin: 0 0 1px !important;
+  }
+  .shop-shell .shop-offers .collectible-text {
+    font-size: 11px !important;
+    line-height: 1.14 !important;
+    overflow: visible !important;
+    margin-bottom: 4px !important;
+  }
+  .shop-shell .shop-offers .collectible-buy {
+    flex: 0 0 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+    margin-top: auto !important;
+  }
+}
+
+@media (min-width: 820px) and (min-height: 520px) {
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg,
+  .shop-shell .shop-offers .collectible-art .emblem-art,
+  .shop-shell .shop-offers .collectible-art .w35-mat {
+    width: 72px !important;
+    height: 72px !important;
+    max-width: 72px !important;
+    max-height: 72px !important;
+  }
+  .shop-shell .shop-offers .collectible-text {
+    font-size: 12px !important;
+    line-height: 1.18 !important;
+    overflow: visible !important;
+  }
+  .shop-shell .shop-rack .collectible-title {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    font-size: 10.5px !important;
+    line-height: 1.12 !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .rarity-gem {
+    left: 4px !important;
+    top: 4px !important;
+    margin-top: 0 !important;
+    right: auto !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .collectible-title {
+    padding: 0 2px !important;
+  }
+  .shop-shell .shop-rack .collectible-kind {
+    display: none !important;
+  }
+  .shop-shell .shop-offers .collectible-kind {
+    left: 24px !important;
+    top: 6px !important;
+    right: auto !important;
+    overflow: visible !important;
+    max-width: none !important;
+  }
+  .shop-shell .shop-rack .collectible-art {
+    width: 30px !important;
+    height: 30px !important;
+    max-width: 30px !important;
+    max-height: 30px !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .shop-shell .shop-rack .collectible-title {
+    white-space: normal !important;
+    overflow: visible !important;
+    font-size: 9.5px !important;
+    line-height: 1.1 !important;
+  }
+  .shop-shell .shop-offers .collectible-text {
+    font-size: 12px !important;
+    line-height: 1.2 !important;
+    overflow: visible !important;
+    margin-bottom: 4px !important;
+  }
+}
+
+@media (max-width: 395px) {
+  .shop-shell .shop-offers .collectible-text {
+    overflow: visible !important;
+    margin-bottom: 4px !important;
+  }
+  .shop-shell .shop-offers .collectible-buy {
+    margin-top: 4px !important;
+  }
+}
+
+/* Wave 36 fix: shop offer joker art must fill its frame (cover) on every viewport. */
+.shop-shell .shop-offers .collectible .collectible-art img,
+.shop-shell .shop-offers .collectible .collectible-art img.joker-art,
+.shop-shell .shop-offers .collectible .collectible-art img.shop-art,
+.shop-shell .shop-offers .collectible .collectible-art img.shuler-art,
+.shop-shell .shop-offers .collectible-art img,
+.shop-shell .shop-offers .collectible-art img.joker-art {
+  object-fit: cover !important;
+}
+
+@media (max-width: 819px) {
+  .shop-shell .shop-offers {
+    grid-auto-rows: auto !important;
+  }
+  .shop-shell .shop-offers .collectible {
+    height: auto !important;
+    min-height: 246px !important;
+    max-height: none !important;
+  }
+  .shop-shell .shop-offers .collectible-text {
+    font-size: 12px !important;
+    line-height: 1.2 !important;
+    overflow: visible !important;
+    margin-bottom: 6px !important;
+  }
+  .shop-shell .shop-offers .collectible-buy {
+    margin-top: auto !important;
+  }
+  .shop-shell .shop-offers .effect-badge {
+    left: 4px !important;
+    top: 30px !important;
+    right: auto !important;
+    bottom: auto !important;
+    max-width: 56px !important;
+    font-size: 9.5px !important;
+    padding: 1px 4px !important;
+  }
+}
+

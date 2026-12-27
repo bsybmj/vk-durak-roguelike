@@ -132,6 +132,7 @@
   function skipFx() { if (fxActive) clearFx(); }
 
   function scan() {
+    lastScanAt = Date.now();
     var felt = document.querySelector('.felt');
     var shell = document.querySelector('.table-shell');
     var bossNow = !!(shell && shell.classList.contains('boss-round')) || !!(felt && felt.classList.contains('boss-hall') && shell);
@@ -146,10 +147,62 @@
   }
 
   var pending = false;
-  function schedule() {
+  var classTimer = 0;
+  var lastScanAt = 0;
+  var CLASS_MUTATION_DELAY = 120;
+  var IGNORED_CLASS_RE = /(^|\s)(?:motion-flyer|cascade-float-pop|w35-mat(?:-[a-z0-9_-]+)?|joker-jiggle|counter-punch)(?=\s|$)/g;
+
+  function elementClassName(el) {
+    if (!el) return '';
+    if (typeof el.className === 'string') return el.className;
+    return el.getAttribute ? (el.getAttribute('class') || '') : '';
+  }
+
+  function classSignature(value) {
+    var raw = ' ' + String(value || '').replace(/\s+/g, ' ') + ' ';
+    return raw.replace(IGNORED_CLASS_RE, ' ').replace(/\s+/g, ' ').replace(/^ | $/g, '');
+  }
+
+  function isIgnoredClassMutation(record) {
+    if (record.type !== 'attributes' || record.attributeName !== 'class') return false;
+    return classSignature(record.oldValue) === classSignature(elementClassName(record.target));
+  }
+
+  function scheduleFrame() {
+    if (classTimer) {
+      window.clearTimeout(classTimer);
+      classTimer = 0;
+    }
     if (pending) return;
     pending = true;
     (window.requestAnimationFrame || setTimeout)(function () { pending = false; scan(); });
+  }
+
+  function flushClassScan() {
+    classTimer = 0;
+    var wait = CLASS_MUTATION_DELAY - (Date.now() - lastScanAt);
+    if (wait > 0) {
+      classTimer = window.setTimeout(flushClassScan, wait);
+      return;
+    }
+    scheduleFrame();
+  }
+
+  function schedule(records) {
+    if (!records || !records.length) return;
+    var allIgnored = true;
+    var onlyClass = true;
+    for (var i = 0; i < records.length; i++) {
+      var record = records[i];
+      if (isIgnoredClassMutation(record)) continue;
+      allIgnored = false;
+      if (record.type !== 'attributes' || record.attributeName !== 'class') onlyClass = false;
+    }
+    if (allIgnored) return;
+    if (!onlyClass) { scheduleFrame(); return; }
+    var wait = CLASS_MUTATION_DELAY - (Date.now() - lastScanAt);
+    if (wait <= 0) { scheduleFrame(); return; }
+    if (!classTimer) classTimer = window.setTimeout(flushClassScan, wait);
   }
 
   function boot() {
@@ -157,7 +210,7 @@
     setVars();
     scan();
     var mo = new MutationObserver(schedule);
-    mo.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+    mo.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'], attributeOldValue: true });
     document.addEventListener('pointerdown', skipFx, true);
     document.addEventListener('touchstart', skipFx, true);
     window.W35ArtPack = { rescan: scan, clearFx: clearFx, showBossVictory: showBossVictory };
