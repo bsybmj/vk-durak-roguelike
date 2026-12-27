@@ -1,0 +1,368 @@
+/* =====================================================================
+   «Козырной Дурак» — Wave 35 art pack (Визуал и UI)
+   Объём карт, материалы модификаторов/изданий, читаемость номиналов,
+   крупные печати, эффектная победа над боссом.
+   Всё включается классом html.w35-art (ставит wave35-artpack.js).
+   Совместимость: Chrome 80 / WebKit. Нет :has(), @layer, @container,
+   color-mix(), dvh. Текстуры встроены как data:URI (см. wave35-artpack.js),
+   поэтому CSS работает и при инъекции через <style>.
+   ===================================================================== */
+
+/* ---------- 1. Объём карт: торец карточной колоды + контактная тень ---------- */
+html.w35-art .card:not(.back):not(.deck-trump-card) {
+  box-shadow:
+    -1px 1px 0 #e6d6b1,
+    -2px 2px 0 #d2bd93,
+    -3px 3px 0 #b39c72,
+    -4px 4px 0 #7a6544,
+    -5px 5px 0 #3b2d1c,
+    0 4px 0 #cdb98f,
+    0 6px 0 #6b5738,
+    0 7px 0 #3b2d1c,
+    -6px 10px 12px rgba(0, 0, 0, 0.42),
+    0 2px 3px rgba(0, 0, 0, 0.28);
+}
+html.w35-art .card.hand.selected,
+html.w35-art .card.hand.is-selected {
+  box-shadow:
+    -1px 1px 0 #e6d6b1,
+    -2px 2px 0 #d2bd93,
+    -3px 3px 0 #b39c72,
+    -4px 4px 0 #7a6544,
+    -5px 5px 0 #3b2d1c,
+    0 4px 0 #cdb98f,
+    0 6px 0 #6b5738,
+    0 7px 0 #3b2d1c,
+    -8px 16px 20px rgba(0, 0, 0, 0.5),
+    0 0 0 2px #d4a44c;
+}
+/* верхняя фаска бумаги — тонкая светлая линия внутри верхнего края */
+html.w35-art .card:not(.back) .card-face::before {
+  content: '';
+  position: absolute;
+  top: 1px; left: 3px; right: 3px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, rgba(255, 250, 232, 0.85), rgba(255, 250, 232, 0));
+  pointer-events: none;
+  z-index: 1;
+}
+/* стопка колоды: видимая толщина — нижние слои смещены сильнее, торец полосатый */
+html.w35-art .deck-layer.layer-2 { transform: translate(4px, -4px); }
+html.w35-art .deck-layer.layer-3 { transform: translate(8px, -8px); }
+html.w35-art .deck-layer.layer-2 .card,
+html.w35-art .deck-layer.layer-2 .card.back,
+html.w35-art .deck-layer.layer-3 .card,
+html.w35-art .deck-layer.layer-3 .card.back {
+  background-color: #e9dab8;
+  box-shadow: inset 0 0 0 1px #8d7654, 1px -1px 0 #6b5738;
+}
+html.w35-art .deck-layer.layer-1 .card.back {
+  box-shadow:
+    1px 1px 0 #efe2c4,
+    2px 2px 0 #5a4630,
+    3px 3px 0 #e6d6b1,
+    4px 4px 0 #5a4630,
+    5px 5px 0 #dccaa2,
+    6px 6px 0 #4a3826,
+    7px 7px 0 #cdb98f,
+    8px 8px 0 #2e2218,
+    10px 12px 14px rgba(0, 0, 0, 0.45);
+}
+/* джокеры в лотке — тот же торец */
+html.w35-art .collectible {
+  box-shadow:
+    0 1px 0 rgba(227, 211, 173, 0.9),
+    0 2px 0 rgba(179, 156, 114, 0.9),
+    0 3px 0 rgba(60, 46, 30, 0.8),
+    1px 6px 9px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- 2. Материалы: слой гравированной фактуры поверх лица карты ---------- */
+html.w35-art .w35-mat {
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 2;
+  background-repeat: repeat;
+  opacity: 1;
+  mix-blend-mode: multiply;
+}
+html.w35-art .card .card-face { position: absolute; }
+html.w35-art .card .wax-seal, html.w35-art .card .card-seal { z-index: 4; }
+
+/* издание «Фольга»: линейная штриховка с зерном, без цветной подложки, двойная графитовая рамка */
+html.w35-art .w35-mat-foil {
+  background-image: var(--w35-foil);
+  background-size: 11px 11px;
+  box-shadow: inset 0 0 0 2px #4f6478, inset 0 0 0 4px rgba(236, 242, 246, 0.95), inset 0 0 0 5px #4f6478;
+}
+html.w35-art .w35-mat-holo {
+  background-image: var(--w35-holo);
+  background-size: 22px 22px;
+  box-shadow: inset 0 0 0 2px rgba(92, 120, 128, 0.8), inset 0 0 0 3px rgba(214, 196, 206, 0.85);
+}
+/* полихром: призматические полосы спектра, рамка малиново-бирюзовая, без золота */
+html.w35-art .w35-mat-poly {
+  background-image: var(--w35-poly);
+  background-size: 30px 30px;
+  mix-blend-mode: multiply;
+  opacity: 0.8;
+  box-shadow: inset 0 0 0 2px #6a4a9c, inset 0 0 0 4px #2a8a86, inset 0 0 0 5px #b8324f;
+}
+html.w35-art .w35-mat-neg {
+  background: rgba(22, 26, 32, 0.62);
+  box-shadow: inset 0 0 0 2px #0e1115, inset 0 0 0 3px #c3cad1;
+}
+html.w35-art .collectible.edition-negative .collectible-art img,
+html.w35-art .collectible.edition-negative .collectible-art svg {
+  filter: invert(0.88) hue-rotate(180deg) saturate(0.7);
+}
+html.w35-art .collectible.edition-negative { box-shadow: 0 0 0 2px #c3cad1, 0 0 0 3px #1b2026, 0 3px 0 rgba(60,46,30,.8), 1px 6px 9px rgba(0,0,0,.4); }
+html.w35-art .w35-mat-gold {
+  background-image: var(--w35-gold), linear-gradient(160deg, rgba(246, 226, 164, 0.34), rgba(212, 164, 76, 0.26) 55%, rgba(168, 118, 32, 0.32));
+  background-size: 18px 18px, 100% 100%;
+  box-shadow: inset 0 0 0 2px #a8781f, inset 0 0 0 3px rgba(248, 236, 192, 0.9);
+}
+/* бонусная фольга: серебряная ромбовидная гильош + холодная подложка */
+html.w35-art .w35-mat-bonusfoil {
+  background-image: var(--w35-bonusfoil), linear-gradient(160deg, rgba(222, 232, 240, 0.6), rgba(170, 190, 208, 0.5));
+  background-size: 18px 18px, 100% 100%;
+  box-shadow: inset 0 0 0 2px rgba(110, 134, 156, 0.85), inset 0 0 0 3px rgba(240, 246, 250, 0.9);
+}
+html.w35-art .w35-mat-glass {
+  background-image: var(--w35-glass);
+  background-size: 40px 40px;
+  box-shadow: inset 0 0 0 2px rgba(110, 160, 176, 0.85);
+}
+html.w35-art .w35-mat-steel {
+  background-image: var(--w35-steel);
+  background-size: 12px 12px;
+  box-shadow: inset 0 0 0 2px #6d8294, inset 0 0 0 3px rgba(200, 212, 222, 0.8);
+}
+html.w35-art .w35-mat-lucky {
+  background-image: var(--w35-lucky);
+  background-size: 30px 30px;
+  box-shadow: inset 0 0 0 2px rgba(184, 134, 47, 0.85);
+}
+/* старый слабый блик изданий гасим, чтобы не было двойного «пластика» */
+html.w35-art .card.edition-foil::before,
+html.w35-art .card.edition-holographic::before,
+html.w35-art .card.edition-polychrome::before { opacity: 0; }
+
+/* джокеры: фактура издания на арте, заметная рамка */
+html.w35-art .collectible .collectible-art { position: relative; }
+html.w35-art .collectible .w35-mat { border-radius: 4px; }
+html.w35-art .collectible.edition-foil { box-shadow: 0 0 0 2px #9fb2c2, 0 3px 0 rgba(60,46,30,.8), 1px 6px 9px rgba(0,0,0,.4); }
+html.w35-art .collectible.edition-holographic { box-shadow: 0 0 0 2px #7d9a9c, 0 3px 0 rgba(60,46,30,.8), 1px 6px 9px rgba(0,0,0,.4); }
+html.w35-art .collectible.edition-polychrome { box-shadow: 0 0 0 2px #c4a15a, 0 3px 0 rgba(60,46,30,.8), 1px 6px 9px rgba(0,0,0,.4); }
+
+/* издания на маленьких джокерах: цветная подложка арта + угловая лента-метка */
+html.w35-art .collectible.edition-foil .collectible-art,
+html.w35-art .collectible.edition-holographic .collectible-art,
+html.w35-art .collectible.edition-polychrome .collectible-art,
+html.w35-art .collectible.edition-negative .collectible-art { overflow: hidden; }
+html.w35-art .collectible .w35-mat::before {
+  content: '';
+  position: absolute;
+  top: 0; right: 0;
+  width: 16px; height: 16px;
+  pointer-events: none;
+}
+html.w35-art .collectible .w35-mat-foil::before { background: linear-gradient(225deg, #4f6478 0 50%, rgba(79,100,120,0) 50%); }
+html.w35-art .collectible .w35-mat-holo::before { background: linear-gradient(225deg, #2c6e6a 0 50%, rgba(44,110,106,0) 50%); }
+html.w35-art .collectible .w35-mat-poly::before { background: linear-gradient(225deg, #b8324f 0 25%, #6a4a9c 25% 40%, #2a8a86 40% 50%, rgba(42,138,134,0) 50%); }
+html.w35-art .collectible .w35-mat-neg::before { background: linear-gradient(225deg, #e6ebef 0 50%, rgba(230,235,239,0) 50%); }
+html.w35-art .collectible.edition-foil .w35-mat-foil { background-color: rgba(150, 172, 190, 0.28); }
+html.w35-art .collectible.edition-holographic .w35-mat-holo { background-color: rgba(80, 140, 134, 0.26); }
+html.w35-art .collectible.edition-polychrome .w35-mat-poly { opacity: 1; }
+html.w35-art .collectible.edition-foil { box-shadow: 0 0 0 2px #4f6478, 0 3px 0 rgba(60,46,30,.8), 1px 6px 9px rgba(0,0,0,.4); }
+html.w35-art .collectible.edition-polychrome { box-shadow: 0 0 0 2px #6a4a9c, 0 0 0 3px #b8324f, 0 3px 0 rgba(60,46,30,.8), 1px 6px 9px rgba(0,0,0,.4); }
+html.w35-art .card .w35-mat::before { content: none; }
+
+/* ---------- 3. Читаемость номиналов и мастей на материалах ---------- */
+html.w35-art .card.gold .atlas-index text,
+html.w35-art .card.foil .atlas-index text,
+html.w35-art .card.edition-foil .atlas-index text,
+html.w35-art .card.edition-holographic .atlas-index text,
+html.w35-art .card.edition-polychrome .atlas-index text,
+html.w35-art .card.glass .atlas-index text {
+  paint-order: stroke fill;
+  stroke: #fbf3df;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+html.w35-art .card.red.gold .atlas-index text,
+html.w35-art .card.red.foil .atlas-index text,
+html.w35-art .card.red.edition-foil .atlas-index text,
+html.w35-art .card.red.edition-holographic .atlas-index text,
+html.w35-art .card.red.edition-polychrome .atlas-index text {
+  fill: #9e1b1b;
+  stroke: #fff7e4;
+  stroke-width: 4.4px;
+}
+html.w35-art .card.gold .atlas-index path,
+html.w35-art .card.foil .atlas-index path,
+html.w35-art .card.edition-foil .atlas-index path,
+html.w35-art .card.edition-holographic .atlas-index path,
+html.w35-art .card.edition-polychrome .atlas-index path {
+  paint-order: stroke fill;
+  stroke: #fbf3df;
+  stroke-width: 2.2px;
+  stroke-linejoin: round;
+}
+
+/* ---------- 4. Печати: размер не меняем (в веере крупная печать налезает на левые пипсы),
+   усиливаем читаемость светлым ободком и тёмной кромкой ---------- */
+html.w35-art .card .wax-seal,
+html.w35-art .card .card-seal {
+  box-shadow:
+    inset 0 0 0 1.5px #f6ecd2,
+    inset 0 0 0 2.5px rgba(27, 24, 21, 0.7),
+    0 1px 2px rgba(0, 0, 0, 0.45);
+}
+html.w35-art .card .seal-glyph {
+  color: #fff6dc;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.6);
+  font-weight: 700;
+}
+
+/* ---------- 5. Победа над боссом ---------- */
+html.w35-art .w35-boss-fx {
+  position: fixed;
+  top: 0; right: 0; bottom: 0; left: 0;
+  pointer-events: none;
+  z-index: 92;
+  overflow: hidden;
+}
+html.w35-art .w35-boss-fx .w35-dim {
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  background: radial-gradient(ellipse at 50% 44%, rgba(20, 14, 10, 0.05) 0%, rgba(20, 14, 10, 0.42) 70%);
+  animation: w35-dim 1500ms ease-out both;
+}
+html.w35-art .w35-boss-fx .w35-rosette {
+  position: absolute;
+  left: 50%; top: 44%;
+  width: 340px; height: 340px;
+  margin: -170px 0 0 -170px;
+  background: var(--w35-rosette) center / contain no-repeat;
+  animation: w35-rosette 1500ms cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+html.w35-art .w35-boss-fx .w35-stamp {
+  position: absolute;
+  left: 50%; top: 44%;
+  width: 250px; height: 110px;
+  margin: -55px 0 0 -125px;
+  background: var(--w35-stamp) center / contain no-repeat;
+  filter: drop-shadow(0 4px 0 rgba(40, 10, 10, 0.55)) drop-shadow(0 8px 12px rgba(0, 0, 0, 0.45));
+  animation: w35-stamp 1500ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+html.w35-art .w35-boss-fx .w35-chip {
+  position: absolute;
+  left: 50%; top: 44%;
+  width: 26px; height: 26px;
+  margin: -13px 0 0 -13px;
+  background-image: var(--w35-suits);
+  background-size: 104px 26px;
+  background-repeat: no-repeat;
+  animation: w35-chip 1300ms cubic-bezier(0.15, 0.7, 0.3, 1) both;
+}
+html.w35-art .w35-boss-fx.w35-out { animation: w35-fade 220ms ease-in both; }
+@keyframes w35-dim { 0% { opacity: 0; } 15% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes w35-rosette {
+  0% { transform: scale(0.3) rotate(-25deg); opacity: 0; }
+  25% { transform: scale(1.05) rotate(0deg); opacity: 1; }
+  80% { transform: scale(1.12) rotate(14deg); opacity: 1; }
+  100% { transform: scale(1.2) rotate(18deg); opacity: 0; }
+}
+@keyframes w35-stamp {
+  0% { transform: scale(2.2) rotate(-10deg); opacity: 0; }
+  22% { transform: scale(0.94) rotate(-4deg); opacity: 1; }
+  32% { transform: scale(1.03) rotate(-4deg); opacity: 1; }
+  42% { transform: scale(1) rotate(-4deg); opacity: 1; }
+  82% { transform: scale(1) rotate(-4deg); opacity: 1; }
+  100% { transform: scale(0.96) rotate(-4deg); opacity: 0; }
+}
+@keyframes w35-chip {
+  0% { transform: translate(0, 0) rotate(0deg) scale(0.4); opacity: 0; }
+  12% { opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(1); opacity: 0; }
+}
+@keyframes w35-fade { to { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html.w35-art .w35-boss-fx .w35-rosette,
+  html.w35-art .w35-boss-fx .w35-stamp,
+  html.w35-art .w35-boss-fx .w35-dim { animation: none; opacity: 1; transform: none; }
+  html.w35-art .w35-boss-fx .w35-stamp { transform: rotate(-4deg); }
+  html.w35-art .w35-boss-fx .w35-chip { display: none; }
+}
+
+/* v2: фактура не ложится на угловые индексы (подложка золота и обводка остаются видимыми) */
+html.w35-art .card .w35-mat {
+  -webkit-mask-image:
+    radial-gradient(ellipse 17px 27px at 13px 24px, rgba(0,0,0,0) 0 72%, #000 100%),
+    radial-gradient(ellipse 17px 27px at calc(100% - 13px) calc(100% - 24px), rgba(0,0,0,0) 0 72%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(ellipse 17px 27px at 13px 24px, rgba(0,0,0,0) 0 72%, #000 100%),
+    radial-gradient(ellipse 17px 27px at calc(100% - 13px) calc(100% - 24px), rgba(0,0,0,0) 0 72%, #000 100%);
+  mask-composite: intersect;
+}
+/* v2: полихром — призматическая рамка; центр гравюры чистый */
+html.w35-art .card .w35-mat-poly {
+  -webkit-mask-image:
+    linear-gradient(#000, #000),
+    linear-gradient(#000, #000),
+    radial-gradient(ellipse 17px 27px at 13px 24px, rgba(0,0,0,0) 0 72%, #000 100%),
+    radial-gradient(ellipse 17px 27px at calc(100% - 13px) calc(100% - 24px), rgba(0,0,0,0) 0 72%, #000 100%);
+  -webkit-mask-size: 100% 100%, calc(100% - 20px) calc(100% - 20px), 100% 100%, 100% 100%;
+  -webkit-mask-position: 0 0, center, 0 0, 0 0;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-composite: xor, source-in, source-in;
+  mask-image:
+    linear-gradient(#000, #000),
+    linear-gradient(#000, #000),
+    radial-gradient(ellipse 17px 27px at 13px 24px, rgba(0,0,0,0) 0 72%, #000 100%),
+    radial-gradient(ellipse 17px 27px at calc(100% - 13px) calc(100% - 24px), rgba(0,0,0,0) 0 72%, #000 100%);
+  mask-size: 100% 100%, calc(100% - 20px) calc(100% - 20px), 100% 100%, 100% 100%;
+  mask-position: 0 0, center, 0 0, 0 0;
+  mask-repeat: no-repeat;
+  mask-composite: exclude, intersect, intersect;
+  opacity: 1;
+}
+html.w35-art .card.compact .w35-mat, html.w35-art .card.mini .w35-mat {
+  -webkit-mask-image: none; mask-image: none;
+}
+
+/* v2b: полихром — только чёткая призматическая рамка из чернильных полос спектра, центр чистый */
+html.w35-art .card .w35-mat-poly {
+  background-image: none;
+  -webkit-mask-image: none; mask-image: none;
+  mix-blend-mode: normal;
+  opacity: 1;
+  box-shadow:
+    inset 0 0 0 1.5px #b8324f,
+    inset 0 0 0 3px #6a4a9c,
+    inset 0 0 0 4.5px #2f5f9e,
+    inset 0 0 0 6px #2a8a86,
+    inset 0 0 0 7px #4f8a3c;
+}
+html.w35-art .card.polychrome, html.w35-art .card.edition-polychrome { border-color: #6a4a9c; }
+/* v2b: издания на маленьких джокерах — крупнее угловая метка и цветная рамка */
+html.w35-art .collectible .w35-mat::before { width: 22px; height: 22px; }
+html.w35-art .collectible.edition-foil .w35-mat-foil { background-color: rgba(120, 146, 168, 0.42); }
+html.w35-art .collectible .w35-mat-foil::before { background: linear-gradient(225deg, #3d5166 0 50%, rgba(61,81,102,0) 50%); }
+html.w35-art .collectible .w35-mat-poly::before { background: linear-gradient(225deg, #b8324f 0 18%, #6a4a9c 18% 32%, #2f5f9e 32% 44%, #2a8a86 44% 52%, rgba(42,138,134,0) 52%); }
+html.w35-art .collectible.edition-polychrome .w35-mat-poly {
+  background-image: none;
+  box-shadow: inset 0 0 0 1.5px #b8324f, inset 0 0 0 3px #6a4a9c, inset 0 0 0 4.5px #2a8a86;
+}
+html.w35-art .collectible.edition-foil { box-shadow: 0 0 0 2px #3d5166, 0 0 0 3px #c9d6e0, 0 3px 0 rgba(60,46,30,.8), 1px 6px 9px rgba(0,0,0,.4); }
+
+/* Wave 35 integration: soften the «Фольга» edition grid so ranks and pips stay calm. */
+html.w35-art .card .w35-mat-foil {
+  opacity: 0.55;
+}
