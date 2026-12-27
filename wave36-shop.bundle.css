@@ -56,13 +56,22 @@
   box-shadow: none !important;
   transform: none !important;
   color: #2a1a08 !important;
-  padding: 3px 6px 3px 16px !important;
-  min-width: 58px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  box-sizing: border-box !important;
+  padding: 3px 8px 3px 20px !important;
+  min-width: 60px !important;
   height: 28px !important;
   text-align: center !important;
   z-index: 5 !important;
 }
-.shop-shell .price-pill .coin-amount { font-weight: 700 !important; justify-content: center !important; }
+.shop-shell .shop-brass-shelf .price-pill {
+  min-width: 64px !important;
+  padding: 0 8px 0 20px !important;
+  white-space: nowrap !important;
+}
+.shop-shell .price-pill .coin-amount { font-weight: 700 !important; justify-content: flex-end !important; }
 /* запасной вид бирки, если переменная не задана */
 .shop-shell .price-pill { outline: 0; }
 
@@ -219,7 +228,7 @@
     position: relative !important; width: 100% !important; height: 100% !important;
     padding: 26px 6px 4px !important; overflow: hidden !important;
   }
-  .shop-shell .shop-brass-shelf .price-pill { position: absolute !important; right: 3px !important; top: 0 !important; left: auto !important; height: 24px !important; min-width: 52px !important; }
+  .shop-shell .shop-brass-shelf .price-pill { position: absolute !important; right: 3px !important; top: 0 !important; left: auto !important; height: 24px !important; min-width: 64px !important; padding: 0 8px 0 20px !important; white-space: nowrap !important; }
   .shop-shell .voucher-pedestal .rarity-gem { position: absolute !important; left: 7px !important; top: 6px !important; right: auto !important; }
   .shop-shell .shop-brass-shelf .collectible-title {
     order: 1 !important; flex: 0 0 auto !important; text-align: center !important; padding: 0 0 0 0 !important; margin: 0 !important;
@@ -354,7 +363,7 @@
     position: relative !important; width: 100% !important; height: 100% !important;
     padding: 28px 5px 4px !important; overflow: hidden !important;
   }
-  .shop-shell .shop-brass-shelf .price-pill { position: absolute !important; right: 3px !important; top: 1px !important; left: auto !important; height: 24px !important; min-width: 52px !important; }
+  .shop-shell .shop-brass-shelf .price-pill { position: absolute !important; right: 3px !important; top: 1px !important; left: auto !important; height: 24px !important; min-width: 64px !important; padding: 0 8px 0 20px !important; white-space: nowrap !important; }
   .shop-shell .shop-brass-shelf .collectible-title { order: 1 !important; flex: 0 0 auto !important; text-align: center !important; padding: 0 !important; margin: 0 !important; font-size: 13px !important; line-height: 15px !important; }
   .shop-shell .shop-brass-shelf .collectible-art { order: 2 !important; position: relative !important; flex: 0 0 auto !important; align-self: center !important; width: 46px !important; height: 46px !important; margin: 2px 0 !important; left: auto !important; top: auto !important; }
   .shop-shell .shop-brass-shelf .collectible-art img, .shop-shell .shop-brass-shelf .collectible-art svg { width: 100% !important; height: 100% !important; object-fit: contain !important; }
@@ -403,7 +412,7 @@
   .shop-shell .shop-rack .collectible.compact .price-pill {
     grid-column: 2 !important; grid-row: 2 !important;
     position: static !important; justify-self: start !important; align-self: center !important;
-    min-width: 0 !important; width: auto !important; height: 18px !important; padding: 0 2px 0 12px !important;
+    min-width: 60px !important; width: auto !important; height: 18px !important; padding: 0 4px 0 20px !important;
     margin: 0 0 0 14px !important; background-size: 100% 100% !important; font-size: 11px !important;
   }
   .shop-shell .shop-rack .collectible.compact .price-pill .coin-amount { font-size: 11px !important; }
@@ -560,53 +569,19 @@
   .shop-shell .shop-rack .shop-rack-slot,
   .shop-shell .shop-rack .shop-rack-slot > .collectible.compact { overflow: visible !important; }
   .shop-shell .shop-rack .shop-rack-slot > .collectible.compact { height: auto !important; min-height: 64px !important; max-height: none !important; }
+  .shop-shell .shop-rack .collectible-title,
   .shop-shell .shop-rack .collectible.compact .collectible-title {
-    overflow: visible !important; max-height: none !important; -webkit-line-clamp: unset !important;
-    font-size: 9.5px !important; line-height: 11px !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    font-size: 9.5px !important;
+    line-height: 1.12 !important;
+    max-height: none !important;
+    -webkit-line-clamp: unset !important;
   }
   .shop-shell .shop-rack, .shop-shell .shop-carousel.has-shop-rack { height: auto !important; max-height: none !important; }
-}
-
-/* Wave 36: compact desktop offers and wrapping joker names. */
-@media (min-width: 820px) and (min-height: 520px) and (max-height: 750px) {
-  .shop-shell .shop-velvet-shelf {
-    margin-top: 4px !important;
-    padding: 6px 8px 6px !important;
-  }
-  .shop-shell .shop-brass-shelf .collectible {
-    height: 122px !important;
-    max-height: 122px !important;
-  }
-  .shop-shell .shop-offers .collectible-art,
-  .shop-shell .shop-offers .collectible-art img,
-  .shop-shell .shop-offers .collectible-art svg,
-  .shop-shell .shop-offers .collectible-art .emblem-art,
-  .shop-shell .shop-offers .collectible-art .w35-mat {
-    max-height: 38px !important;
-    width: 38px !important;
-    height: 38px !important;
-  }
-  .shop-shell .shop-offers .collectible-inner {
-    padding: 24px 6px 4px !important;
-    gap: 1px !important;
-  }
-  .shop-shell .shop-offers .collectible-title {
-    font-size: 12px !important;
-    line-height: 1.12 !important;
-    margin: 0 0 1px !important;
-  }
-  .shop-shell .shop-offers .collectible-text {
-    font-size: 11px !important;
-    line-height: 1.14 !important;
-    overflow: visible !important;
-    margin-bottom: 4px !important;
-  }
-  .shop-shell .shop-offers .collectible-buy {
-    flex: 0 0 30px !important;
-    height: 30px !important;
-    min-height: 30px !important;
-    margin-top: auto !important;
-  }
 }
 
 @media (min-width: 820px) and (min-height: 520px) {
@@ -659,12 +634,69 @@
   }
 }
 
+/* Wave 36: compact desktop offers and wrapping joker names. */
+@media (min-width: 820px) and (min-height: 520px) and (max-height: 750px) {
+  .shop-shell .shop-offers .collectible {
+    height: 100% !important;
+    min-height: 164px !important;
+    max-height: none !important;
+    overflow: hidden !important;
+  }
+  .shop-shell .shop-velvet-shelf {
+    margin-top: 4px !important;
+    padding: 6px 8px 6px !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible {
+    height: 122px !important;
+    max-height: 122px !important;
+  }
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg,
+  .shop-shell .shop-offers .collectible-art .emblem-art,
+  .shop-shell .shop-offers .collectible-art .w35-mat {
+    max-width: 34px !important;
+    max-height: 34px !important;
+    width: 34px !important;
+    height: 34px !important;
+  }
+  .shop-shell .shop-offers .collectible-inner {
+    padding: 20px 6px 4px !important;
+    gap: 1px !important;
+  }
+  .shop-shell .shop-offers .collectible-title {
+    font-size: 12px !important;
+    line-height: 1.12 !important;
+    margin: 0 0 1px !important;
+  }
+  .shop-shell .shop-offers .collectible-text {
+    min-height: 32px !important;
+    max-height: 46px !important;
+    font-size: 10.5px !important;
+    line-height: 1.14 !important;
+    overflow: visible !important;
+    margin-bottom: 2px !important;
+  }
+  .shop-shell .shop-offers .collectible-buy {
+    height: auto !important;
+    min-height: 28px !important;
+    padding: 2px 6px !important;
+    flex: 0 0 auto !important;
+    margin-top: auto !important;
+  }
+  .shop-shell .shop-offers .collectible-kind {
+    left: 24px !important;
+    max-width: calc(100% - 86px) !important;
+    font-size: 9px !important;
+  }
+}
+
 @media (max-width: 375px) {
   .shop-shell .shop-rack .collectible-title {
     white-space: normal !important;
     overflow: visible !important;
     font-size: 9.5px !important;
-    line-height: 1.1 !important;
+    line-height: 1.12 !important;
   }
   .shop-shell .shop-offers .collectible-text {
     font-size: 12px !important;
@@ -720,6 +752,251 @@
     max-width: 56px !important;
     font-size: 9.5px !important;
     padding: 1px 4px !important;
+  }
+}
+
+@media (min-width: 820px) and (max-width: 1140px) and (min-height: 520px) {
+  .shop-shell .shop-offers .collectible {
+    height: 100% !important;
+    min-height: 176px !important;
+    max-height: none !important;
+    overflow: hidden !important;
+  }
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-offers .collectible-art img,
+  .shop-shell .shop-offers .collectible-art svg,
+  .shop-shell .shop-offers .collectible-art .emblem-art,
+  .shop-shell .shop-offers .collectible-art .w35-mat {
+    width: 38px !important;
+    height: 38px !important;
+    max-width: 38px !important;
+    max-height: 38px !important;
+  }
+  .shop-shell .shop-offers .collectible-inner {
+    padding: 22px 6px 5px !important;
+    gap: 2px !important;
+  }
+  .shop-shell .shop-offers .collectible-text {
+    min-height: 36px !important;
+    max-height: 56px !important;
+    font-size: 10.5px !important;
+    line-height: 1.15 !important;
+    margin-bottom: 3px !important;
+  }
+  .shop-shell .shop-offers .collectible-buy {
+    height: auto !important;
+    min-height: 28px !important;
+    padding: 2px 6px !important;
+    flex: 0 0 auto !important;
+    margin-top: auto !important;
+  }
+  .shop-shell .shop-offers .collectible-kind {
+    left: 20px !important;
+    max-width: calc(100% - 86px) !important;
+    font-size: 9px !important;
+  }
+  .shop-shell .shop-rack { gap: 5px !important; }
+  .shop-shell .shop-rack .shop-rack-slot {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    max-width: calc(20% - 4px) !important;
+    overflow: hidden !important;
+  }
+  .shop-shell .shop-rack .shop-rack-slot > .collectible.compact,
+  .shop-shell .shop-rack .shop-rack-slot > .rack-slot {
+    width: auto !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 64px !important;
+    min-height: 64px !important;
+    max-height: 64px !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .collectible-inner {
+    grid-template-columns: 36px minmax(0, 1fr) !important;
+  }
+  .shop-shell .shop-rack .collectible.compact .collectible-art,
+  .shop-shell .shop-rack .collectible.compact .collectible-art img,
+  .shop-shell .shop-rack .collectible.compact .collectible-art .w35-mat {
+    width: 34px !important;
+    height: 34px !important;
+    max-width: 34px !important;
+    max-height: 34px !important;
+  }
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions,
+  .shop-shell .shop-rack .shop-rack-slot > .shop-rack-actions.spacer {
+    width: 50px !important;
+    flex: 0 0 50px !important;
+    height: 64px !important;
+    overflow: hidden !important;
+  }
+  .shop-shell .shop-rack .collectible-sell {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    padding: 0 3px !important;
+    font-size: 9.5px !important;
+    box-sizing: border-box !important;
+  }
+}
+
+@media (max-height: 519px) {
+  .felt.screen-shop,
+  .shop-shell {
+    height: 100vh !important;
+    min-height: 100vh !important;
+    max-height: 100vh !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  .shop-shell .shop-scroll {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    padding-bottom: 6px !important;
+  }
+  .shop-shell .shop-head,
+  .shop-shell .shop-top,
+  .shop-shell .shop-rack,
+  .shop-shell .shop-carousel.has-shop-rack {
+    flex: 0 0 auto !important;
+  }
+  .shop-shell .shop-rack {
+    height: auto !important;
+    min-height: 56px !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .shop-shell .shop-carousel.has-shop-rack {
+    height: auto !important;
+    min-height: 56px !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .shop-shell .shop-head {
+    margin-bottom: 4px !important;
+  }
+  .shop-shell .shop-velvet-shelf,
+  .shop-shell .shop-brass-shelf {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .shop-shell .shop-offers {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    grid-auto-rows: auto !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .shop-shell .shop-offers .collectible,
+  .shop-shell .shop-brass-shelf .collectible {
+    height: auto !important;
+    min-height: 146px !important;
+    max-height: none !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible,
+  .shop-shell .voucher-pedestal .collectible {
+    height: auto !important;
+    min-height: 164px !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+  .shop-shell .voucher-pedestal .collectible-title {
+    display: block !important;
+    visibility: visible !important;
+    font-size: 11px !important;
+  }
+  .shop-shell .shop-offers .collectible-inner,
+  .shop-shell .shop-brass-shelf .collectible-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 22px 6px 6px !important;
+    gap: 3px !important;
+    height: auto !important;
+    min-height: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .shop-shell .shop-offers .collectible-art,
+  .shop-shell .shop-brass-shelf .collectible-art {
+    width: 38px !important;
+    height: 38px !important;
+    max-width: 38px !important;
+    max-height: 38px !important;
+  }
+  .shop-shell .shop-brass-shelf .collectible-art,
+  .shop-shell .shop-packs .collectible-art {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    flex: 0 0 38px !important;
+    align-self: center !important;
+  }
+  .shop-shell .shop-offers .collectible-text,
+  .shop-shell .shop-brass-shelf .collectible-text {
+    display: block !important;
+    white-space: normal !important;
+    -webkit-line-clamp: unset !important;
+    overflow: visible !important;
+    font-size: 11px !important;
+    line-height: 1.18 !important;
+    margin-bottom: 5px !important;
+  }
+  .shop-shell .shop-offers .collectible-buy,
+  .shop-shell .shop-brass-shelf .collectible-buy {
+    position: static !important;
+    margin-top: auto !important;
+    height: auto !important;
+    min-height: 30px !important;
+    flex: 0 0 auto !important;
+    padding: 3px 6px !important;
+    line-height: 1.1 !important;
+  }
+  .shop-shell .shop-offers .rarity-gem {
+    left: 6px !important;
+    top: 6px !important;
+  }
+  .shop-shell .shop-offers .collectible-kind {
+    display: none !important;
+  }
+  .shop-shell .shop-offers .effect-badge {
+    left: auto !important;
+    right: 60px !important;
+    top: 5px !important;
+    bottom: auto !important;
+    font-size: 9px !important;
+  }
+  .shop-shell .shop-rack .collectible-title {
+    display: block !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    font-size: 10px !important;
+    line-height: 1.12 !important;
+  }
+  .shop-shell .shop-brass-shelf,
+  .shop-shell .shop-packs {
+    display: grid !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .shop-shell .shop-brass-shelf {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  }
+  .shop-shell .shop-packs {
+    grid-column: 2 / -1 !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 8px !important;
   }
 }
 
