@@ -348,10 +348,18 @@ html.w37-art .card .card-seal,
 }
 @media (max-width: 400px) {
   .table-shell.boss-round .opponent-strip .speech-bubble {
-    white-space: nowrap !important;
+    white-space: normal !important;
     font-size: 10px !important;
-    max-width: none !important;
+    line-height: 1.25 !important;
+    max-width: calc(100vw - 108px) !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
   }
+}
+/* Ensure boss rule strip remains visible on all iPhone viewports including 17e (390x651) */
+.table-shell.boss-round .boss-rule-strip {
+  display: block !important;
+  visibility: visible !important;
 }
 /* Имена джокеров в лотке стола */
 .table-shell .battle-joker .collectible-title,
@@ -364,11 +372,15 @@ html.w37-art .card .card-seal,
 }
 
 /* ---------- 6. Эффект большой комбинации: плоские гравюрные лучи и штамп, без мягкого свечения ---------- */
+.table-shell .scoreboard {
+  position: relative;
+  z-index: 95;
+}
 .w37-fx {
   position: fixed;
   left: 0; top: 0; right: 0; bottom: 0;
   pointer-events: none !important;
-  z-index: 60;
+  z-index: 88;
   overflow: hidden;
 }
 .w37-fx-frame {
@@ -455,25 +467,62 @@ html.w37-art .card .card-seal,
   transform: rotate(-6deg) scale(1.25);
 }
 .w37-fx-stamp.w37-t3 { background: #6d1d3f; font-size: 19px; width: 320px; margin-left: -160px; }
-.w37-fx-stamp.w37-t4 { background: #1b120b; color: #f3d27a; border-color: #f3d27a; font-size: 28px; width: 320px; margin-left: -160px; }
-.w37-fx-go .w37-fx-stamp { animation: w37stamp 1.15s ease-out both; }
-.w37-fx-go.w37-t4 .w37-fx-stamp { animation-duration: 1.5s; }
+.w37-fx-stamp.w37-t4 {
+  background: #1b120b;
+  color: #f3d27a;
+  border-color: #f3d27a;
+  font-size: 22px;
+  line-height: 1.15;
+  width: 300px;
+  margin-left: -150px;
+  padding: 8px 10px;
+  white-space: normal;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.w37-stamp-kicker {
+  display: block;
+  font-size: 13px;
+  line-height: 1.1;
+  letter-spacing: 0.1em;
+  color: #f7e6b5;
+}
+.w37-stamp-main {
+  display: block;
+  font-size: 24px;
+  line-height: 1.15;
+  color: #f3d27a;
+}
+.w37-fx-go .w37-fx-stamp { animation: w37stamp 1.32s ease-out both; }
+.w37-fx-go.w37-t4 .w37-fx-stamp { animation-duration: 1.52s; }
 @keyframes w37stamp {
-  0% { opacity: 0; transform: rotate(-6deg) scale(1.2); }
-  18% { opacity: 1; transform: rotate(-6deg) scale(0.94); }
-  30% { transform: rotate(-6deg) scale(1.04); }
-  42% { transform: rotate(-6deg) scale(1); }
-  78% { opacity: 1; }
-  100% { opacity: 0; transform: rotate(-6deg) scale(1); }
+  0% { opacity: 0; transform: rotate(-4deg) scale(1.18); }
+  12% { opacity: 1; transform: rotate(-4deg) scale(0.96); }
+  22% { opacity: 1; transform: rotate(-4deg) scale(1.02); }
+  30% { opacity: 1; transform: rotate(-4deg) scale(1); }
+  84% { opacity: 1; transform: rotate(-4deg) scale(1); }
+  100% { opacity: 0; transform: rotate(-4deg) scale(0.98); }
 }
 .w37-fx-suit {
   position: absolute;
   left: 50%;
   top: 42%;
-  font-size: 22px;
-  line-height: 22px;
-  color: #9e241d;
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+  margin-top: -11px;
+  color: #b4231d;
   opacity: 0;
+}
+.w37-fx-suit svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+html.w37-hitpause .baize-frame {
+  transform: scale(0.992);
 }
 .w37-fx-suit.w37-black { color: #1b120b; }
 .w37-fx-go .w37-fx-suit { animation: w37suit 1.1s ease-out both; }
@@ -493,5 +542,49 @@ html.w37-shake .table-shell { animation: w37shake 0.42s ease-in-out both; }
 @media (prefers-reduced-motion: reduce) {
   .w37-fx-go .w37-fx-stamp, .w37-fx-go .w37-fx-ray, .w37-fx-go .w37-fx-suit, .w37-fx-go .w37-fx-frame, .w37-fx-go .w37-fx-ring, html.w37-shake .table-shell {
     animation-duration: 0.01s !important;
+  }
+}
+
+/* ---------- Wave 38 fixes: seals, foil contrast, desktop combo line ---------- */
+.card.hand .wax-seal,
+.card.hand .card-seal,
+html.w35-art .card.hand .wax-seal,
+html.w35-art .card.hand .card-seal,
+html.w37-art .card.hand .wax-seal,
+html.w37-art .card.hand .card-seal {
+  left: auto !important;
+  right: 4px !important;
+  top: 4px !important;
+  bottom: auto !important;
+  width: 16px !important;
+  height: 16px !important;
+  min-width: 16px !important;
+  min-height: 16px !important;
+}
+
+.card.foil .card-corner,
+.card.edition-foil .card-corner {
+  color: #111315 !important;
+  font-weight: 800 !important;
+  text-shadow: 0 0 2px rgba(255, 255, 255, 0.95), 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+}
+.card.foil.red .card-corner,
+.card.edition-foil.red .card-corner,
+.card.foil.suit-hearts .card-corner,
+.card.foil.suit-diamonds .card-corner,
+.card.edition-foil.suit-hearts .card-corner,
+.card.edition-foil.suit-diamonds .card-corner {
+  color: #9e1414 !important;
+}
+
+@media (min-width: 820px) and (min-height: 520px) {
+  .table-shell .scoreboard .score-hints .combo-label {
+    white-space: normal !important;
+    text-overflow: clip !important;
+    overflow: visible !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+    line-height: 1.25 !important;
+    font-size: 12px !important;
   }
 }

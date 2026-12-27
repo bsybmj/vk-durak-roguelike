@@ -42,8 +42,8 @@
     return m ? m[1] : null;
   }
   function swap(img, folder, dict) {
-    if (img.getAttribute('data-w37') === '1') return;
     var src = img.getAttribute('src') || '';
+    if (src.indexOf('data:') === 0 && img.getAttribute('data-w37') === '1') return;
     var id = idFromSrc(src, folder);
     if (!id || !dict[id]) return;
     var next = dict[id];
@@ -79,13 +79,22 @@
     setInterval(scan, 500);
   }
 
-  /* ---- big combo FX hook: flat 2D engraved print sunburst, zero soft glow ---- */
-  var SUITS = ['\u2660', '\u2665', '\u2666', '\u2663'];
+  /* ---- big combo FX hook: flat 2D engraved print sunburst, crisp vector suits, zero flash ---- */
+  var SUIT_SVGS = [
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C9 6.5 4 9.6 4 13.5c0 2.5 1.9 4.3 4.2 4.3 1.4 0 2.6-.7 3.3-1.8-.1 2.2-.8 3.9-2.5 5h6c-1.7-1.1-2.4-2.8-2.5-5 .7 1.1 1.9 1.8 3.3 1.8 2.3 0 4.2-1.8 4.2-4.3C20 9.6 15 6.5 12 2z"/></svg>',
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.2C7.1 17.5 3.5 14 3.5 9.5 3.5 6.5 5.8 4.2 8.6 4.2c1.6 0 3 .8 3.4 2.1.4-1.3 1.8-2.1 3.4-2.1 2.8 0 5.1 2.3 5.1 5.3 0 4.5-3.6 8-8.5 11.7z"/></svg>',
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2 20.5 12 12 21.8 3.5 12z"/></svg>',
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2a3.7 3.7 0 0 0-3.2 5.5 3.8 3.8 0 1 0-1.6 7.3c1.6 0 2.9-.8 3.6-2-.1 2.4-.8 4.3-2.5 5.8h7.4c-1.7-1.5-2.4-3.4-2.5-5.8.7 1.2 2 2 3.6 2a3.8 3.8 0 1 0-1.6-7.3A3.7 3.7 0 0 0 12 3.2z"/></svg>'
+  ];
   var layer = null;
+  var clearTimer = null;
+  var shakeTimer = null;
   function clear() {
+    if (clearTimer) { clearTimeout(clearTimer); clearTimer = null; }
+    if (shakeTimer) { clearTimeout(shakeTimer); shakeTimer = null; }
     if (layer && layer.parentNode) layer.parentNode.removeChild(layer);
     layer = null;
-    document.documentElement.className = document.documentElement.className.replace(/\s*w37-shake/g, '');
+    document.documentElement.className = document.documentElement.className.replace(/\s*w37-shake/g, '').replace(/\s*w37-hitpause/g, '');
   }
   function play(tier, label) {
     tier = Math.max(2, Math.min(4, tier | 0 || 2));
@@ -93,10 +102,6 @@
     layer = document.createElement('div');
     layer.className = 'w37-fx w37-t' + tier;
     layer.setAttribute('aria-hidden', 'true');
-
-    var frame = document.createElement('div');
-    frame.className = 'w37-fx-frame';
-    layer.appendChild(frame);
 
     var rays = tier === 2 ? 10 : tier === 3 ? 14 : 18;
     for (var r = 0; r < rays; r++) {
@@ -112,14 +117,13 @@
     ring.className = 'w37-fx-ring';
     layer.appendChild(ring);
 
-    var n = tier === 2 ? 8 : tier === 3 ? 14 : 22;
+    var n = tier === 2 ? 8 : tier === 3 ? 14 : 20;
     for (var s = 0; s < n; s++) {
       var sp = document.createElement('span');
-      var suit = SUITS[s % 4];
       sp.className = 'w37-fx-suit' + (s % 4 === 0 || s % 4 === 3 ? ' w37-black' : '');
-      sp.appendChild(document.createTextNode(suit));
+      sp.innerHTML = SUIT_SVGS[s % 4];
       var ang = (s / n) * Math.PI * 2;
-      var dist = 90 + (s % 3) * 30 + tier * 12;
+      var dist = 88 + (s % 3) * 28 + tier * 12;
       sp.style.setProperty('--dx', Math.round(Math.cos(ang) * dist) + 'px');
       sp.style.setProperty('--dy', Math.round(Math.sin(ang) * dist) + 'px');
       sp.style.setProperty('--rot', ((s * 47) % 90 - 45) + 'deg');
@@ -128,15 +132,35 @@
 
     var stamp = document.createElement('div');
     stamp.className = 'w37-fx-stamp w37-t' + tier;
-    stamp.appendChild(document.createTextNode(label || (tier >= 4 ? 'КОЗЫРНОЙ УДАР!' : tier === 3 ? 'СИЛЬНАЯ КОМБИНАЦИЯ!' : 'КОМБИНАЦИЯ!')));
+    if (tier >= 4) {
+      var kicker = document.createElement('span');
+      kicker.className = 'w37-stamp-kicker';
+      kicker.appendChild(document.createTextNode('КОЗЫРНОЙ УДАР!'));
+      stamp.appendChild(kicker);
+      if (label && label.toUpperCase() !== 'КОЗЫРНОЙ УДАР!') {
+        var main = document.createElement('span');
+        main.className = 'w37-stamp-main';
+        main.appendChild(document.createTextNode(label));
+        stamp.appendChild(main);
+      }
+    } else {
+      stamp.appendChild(document.createTextNode(label || (tier === 3 ? 'СИЛЬНАЯ КОМБИНАЦИЯ!' : 'КОМБИНАЦИЯ!')));
+    }
     layer.appendChild(stamp);
 
     document.body.appendChild(layer);
-    if (tier >= 3) document.documentElement.className += ' w37-shake';
+    if (tier >= 4) {
+      document.documentElement.className += ' w37-hitpause';
+      shakeTimer = setTimeout(function () {
+        document.documentElement.className = document.documentElement.className.replace(/\s*w37-hitpause/g, '') + ' w37-shake';
+      }, 65);
+    } else if (tier >= 3) {
+      document.documentElement.className += ' w37-shake';
+    }
     void layer.offsetWidth;
     layer.className += ' w37-fx-go';
-    var ms = tier >= 4 ? 1600 : 1250;
-    setTimeout(clear, ms);
+    var ms = tier >= 4 ? 1550 : 1350;
+    clearTimer = setTimeout(clear, ms);
     return ms;
   }
 
