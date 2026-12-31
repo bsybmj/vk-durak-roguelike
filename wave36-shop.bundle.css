@@ -91,7 +91,7 @@
     display: flex !important; flex-direction: column !important;
   }
   .shop-shell .shop-scroll > div:first-child { flex: 0 0 auto !important; height: auto !important; min-height: 0 !important; }
-  .shop-shell .shop-scroll > .shop-velvet-shelf { flex: 1 1 auto !important; min-height: 0 !important; }
+  .shop-shell .shop-scroll > .shop-velvet-shelf { flex: 0 0 auto !important; min-height: 0 !important; }
   .shop-shell .shop-scroll > .shop-brass-shelf { flex: 0 0 auto !important; }
 
   /* --- компактный лоток джокеров --- */

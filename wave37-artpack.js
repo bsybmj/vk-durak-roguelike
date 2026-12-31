@@ -4,7 +4,7 @@
      <link rel="stylesheet" href="wave37-shop-fixes.css">
      <script src="wave37-artpack-assets.js" defer></script>
      <script src="wave37-artpack.js" defer></script>
-   Подменяет src у img.joker-art и img.opponent-portrait на гравюры пака.
+   Подменяет src у img.opponent-portrait на гравюры пака. Джокеры остаются на клубных пластинах.
    Не трогает счёт, полёт карт и последовательность хода.
    Эффект большой комбинации — только по вызову window.W37ComboFX.play(tier, label). */
 (function () {
@@ -61,8 +61,6 @@
     }
   }
   function scan() {
-    var js = document.querySelectorAll('img.joker-art');
-    for (var i = 0; i < js.length; i++) swap(js[i], 'art/jokers/', A.jokers);
     var ps = document.querySelectorAll('img.opponent-portrait');
     for (var k = 0; k < ps.length; k++) swap(ps[k], 'art/portraits/', A.portraits);
   }
@@ -170,12 +168,13 @@
     var strip = document.querySelector('.boss-rule-strip');
     var shell = document.querySelector('.table-shell');
     if (!shell) return;
-    var wrap = strip && strip.getBoundingClientRect().height > 20;
-    var has = (' ' + shell.className + ' ').indexOf(' w37-rule-wrap ') >= 0;
-    if (wrap && !has) shell.className = (shell.className + ' w37-rule-wrap').trim();
-    if (!wrap && has) shell.className = (' ' + shell.className + ' ').replace(' w37-rule-wrap ', ' ').trim();
+    var wrap = !!(strip && strip.getBoundingClientRect().height > 20);
+    if (wrap) shell.classList.add('w37-rule-wrap');
+    else shell.classList.remove('w37-rule-wrap');
   }
+  markRule();
   setInterval(markRule, 300);
+  if (window.addEventListener) window.addEventListener('resize', markRule);
 
   window.W37ComboFX = {
     play: play,
