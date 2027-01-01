@@ -606,7 +606,7 @@ html.w37-art .card.hand .card-seal {
   .table-shell:not(.boss-round) .deck-pile .deck-count,
   .table-shell:not(.boss-round) .deck-count {
     top: -92px !important;
-    right: -46px !important;
+    right: 2px !important;
   }
 }
 
